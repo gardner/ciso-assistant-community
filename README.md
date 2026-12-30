@@ -388,7 +388,7 @@ CISO Assistant ships 200+ frameworks, plus threat and TTP catalogs and reference
 4. ANSSI : Recommandations pour la protection des systèmes d'information essentiels (v1.0) 🇫🇷
 5. ANSSI : Recommandations de sécurité pour l'architecture d'un système de journalisation (v2.0) 🇫🇷
 6. ANSSI : Recommandations de sécurité relatives à TLS (v1.2) 🇫🇷
-7. New Zealand Information Security Manual (NZISM) v3 🇳🇿
+7. New Zealand Information Security Manual (NZISM) v3 and v4 🇳🇿
 8. Clausier de sécurité numérique du Club RSSI Santé v2024 🇫🇷
 9. Référentiel National de Sécurité de l’Information (RNSI), MPT Algérie - 2020 🇩🇿
 10. Misure minime di sicurezza ICT per le pubbliche amministrazioni, AGID Italia 🇮🇹
