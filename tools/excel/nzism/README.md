@@ -20,7 +20,11 @@ starts at revision 1. For later updates to the same edition, increment
 
 Each paragraph with a compliance level becomes one assessable control.
 The importer creates groups for the classification and compliance pairs in
-the export. It keeps the published v3 group IDs when processing v3 XML.
+the export.
+
+When rebuilding v3, use the converter directly after generating the workbook.
+The v2 checker rejects spaces and slashes in the published v3 group IDs.
+The importer preserves those IDs so existing audit selections continue to match.
 
 The workbook contains text only. Standalone figures refer back to the
 manual, and long glossary entries continue in non-assessable child rows

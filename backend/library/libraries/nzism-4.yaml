@@ -410,58 +410,57 @@ objects:
         \ Classification System that may change where the authority for accreditation\
         \ lies.\nInformation Classification | MUST and MUST NOT controls | SHOULD\
         \ and SHOULD NOT controls | Accreditation Authority\nInformation classified\
-        \ RESTRICTED and below, including UNCLASSIFIED and Official Information |\
-        \ Controls are baseline or \u201Csystems hygiene\u201D controls and are essential\
-        \ for the secure use of a system or service. Non-use is high risk and mitigation\
-        \ is essential. If the control cannot be directly implemented, suitable compensating\
-        \ controls MUST be selected to manage identified risks. The Accreditation\
-        \ Authority may grant a Waiver or Exception from a specific requirement if\
-        \ the level of residual risk is within the agency\u2019s risk appetite. Some\
-        \ baseline controls cannot be individually risk managed by agencies without\
-        \ jeopardising multi-agency, All-of-Government or international systems and\
-        \ related information. | Control represents good and recommended practice.\
-        \ Non-use may be medium to high risk. Non-use of controls is formally recorded,\
-        \ compensating controls selected as required and residual risk acknowledged\
+        \ RESTRICTED and below,\nincluding UNCLASSIFIED\nand Official Information\
+        \ | Controls are baseline or \u201Csystems hygiene\u201D controls and are\
+        \ essential for the secure use of a system or service. Non-use is high risk\
+        \ and mitigation is essential.\nIf the control cannot be directly implemented,\
+        \ suitable compensating controls MUST be selected to manage identified risks.\n\
+        The Accreditation Authority may grant a Waiver or Exception from a specific\
+        \ requirement if the level of residual risk is within the agency\u2019s risk\
+        \ appetite.\nSome baseline controls cannot be individually risk managed by\
+        \ agencies without jeopardising multi-agency, All-of-Government or international\
+        \ systems and related information. | Control represents good and recommended\
+        \ practice. Non-use may be medium to high risk.\nNon-use of controls is formally\
+        \ recorded, compensating controls selected as required and residual risk acknowledged\
         \ to be within the agency\u2019s risk appetite and formally agreed and signed\
         \ off by the Accreditation Authority. | Agency Head/Chief Executive/Director\
         \ General (or formal delegate)\nAll systems or services classified CONFIDENTIAL\
         \ and above. | This is a baseline for any use of High Assurance Cryptographic\
         \ Equipment (HACE) or the establishment of any compartments or the handling\
-        \ of any endorsed information (see below). The Controls are baseline or \u201C\
+        \ of any endorsed information (see below).\nThe Controls are baseline or \u201C\
         systems hygiene\u201D controls and are essential for the secure use of a system\
-        \ or service. Non-use is high or very high risk and mitigation is essential.\
-        \ If the control cannot be directly implemented and suitable compensating\
-        \ controls MUST be selected to manage identified risks. The Accreditation\
-        \ Authority may grant a Waiver or Exception from a specific requirement if\
-        \ the level of residual risk is within the agency\u2019s risk appetite. Some\
-        \ baseline controls cannot be individually risk managed by agencies without\
-        \ jeopardising multi-agency, All-of-Government or international systems and\
-        \ related information. | This is a baseline for any use of High Assurance\
-        \ Cryptographic Equipment (HACE) or the establishment of any compartments\
-        \ or the handling of any endorsed information (See below). Control represents\
-        \ good and recommended practice. Non-use may be high risk Non-use of controls\
-        \ is formally recorded, compensating controls selected as required and residual\
-        \ risk formally acknowledged to be within the agency\u2019s risk appetite\
-        \ and agreed and signed off by the Accreditation Authority | Agency Head/Chief\
-        \ Executive/Director General (or formal delegate)\nAll use of High Assurance\
-        \ Cryptographic Equipment (HACE) All systems or services with compartmented\
-        \ or caveated information classified CONFIDENTIAL and above. | Accreditation\
-        \ based on work conducted by the agency and authority to operate by the Agency\
-        \ Head. Controls are baseline or \u201Csystems hygiene\u201D controls and\
-        \ are essential for the secure use of a system or service. Non-use is high\
-        \ or very high risk and mitigation is essential. If the control cannot be\
-        \ directly implemented and suitable compensating controls MUST be selected\
-        \ to manage identified risks. The Accreditation Authority may grant a Waiver\
-        \ or Exception from a specific requirement if the level of residual risk is\
-        \ within the agency\u2019s risk appetite. Some baseline controls cannot be\
-        \ individually risk managed by agencies without jeopardising multi-agency,\
-        \ All-of-Government or international systems and related information. | Accreditation\
-        \ based on work conducted by the agency and authority to operate by the Agency\
-        \ Head. Control represents good and recommended practice. Non-use may be high\
-        \ risk Non-use of controls is formally recorded, compensating controls selected\
-        \ as required and residual risk formally acknowledged to be within the agency\u2019\
-        s risk appetite and agreed and signed off by the Accreditation Authority.\
-        \ | Director GCSB (or formal delegate)"
+        \ or service. Non-use is high or very high risk and mitigation is essential.\n\
+        If the control cannot be directly implemented and suitable compensating controls\
+        \ MUST be selected to manage identified risks.\nThe Accreditation Authority\
+        \ may grant a Waiver or Exception from a specific requirement if the level\
+        \ of residual risk is within the agency\u2019s risk appetite.\nSome baseline\
+        \ controls cannot be individually risk managed by agencies without jeopardising\
+        \ multi-agency, All-of-Government or international systems and related information.\
+        \ | This is a baseline for any use of High Assurance Cryptographic Equipment\
+        \ (HACE) or the establishment of any compartments or the handling of any endorsed\
+        \ information (See below).\nControl represents good and recommended practice.\
+        \ Non-use may be high risk\nNon-use of controls is formally recorded, compensating\
+        \ controls selected as required and residual risk formally acknowledged to\
+        \ be within the agency\u2019s risk appetite and agreed and signed off by the\
+        \ Accreditation Authority | Agency Head/Chief Executive/Director General (or\
+        \ formal delegate)\nAll use of High Assurance Cryptographic Equipment (HACE)\n\
+        All systems or services with compartmented or caveated information classified\
+        \ CONFIDENTIAL and above. | Accreditation based on work conducted by the agency\
+        \ and authority to operate by the Agency Head.\nControls are baseline or \u201C\
+        systems hygiene\u201D controls and are essential for the secure use of a system\
+        \ or service. Non-use is high or very high risk and mitigation is essential.\n\
+        If the control cannot be directly implemented and suitable compensating controls\
+        \ MUST be selected to manage identified risks.\nThe Accreditation Authority\
+        \ may grant a Waiver or Exception from a specific requirement if the level\
+        \ of residual risk is within the agency\u2019s risk appetite.\nSome baseline\
+        \ controls cannot be individually risk managed by agencies without jeopardising\
+        \ multi-agency, All-of-Government or international systems and related information.\
+        \ | Accreditation based on work conducted by the agency and authority to operate\
+        \ by the Agency Head.\nControl represents good and recommended practice. Non-use\
+        \ may be high risk\nNon-use of controls is formally recorded, compensating\
+        \ controls selected as required and residual risk formally acknowledged to\
+        \ be within the agency\u2019s risk appetite and agreed and signed off by the\
+        \ Accreditation Authority. | Director GCSB (or formal delegate)"
     - urn: urn:defend:risk:req_node:nzism-v4:1.1:3:3
       assessable: false
       depth: 4
@@ -967,10 +966,10 @@ objects:
         \ Information technology \u2014 Security techniques \u2014 Evaluation criteria\
         \ for IT security \u2014 Part 3: Security assurance components | ISO | https://www.iso.org/standard/46413.html\n\
         | AISEP Evaluated Products List | ASD | https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism/cyber-security-guidelines/guidelines-evaluated-products\n\
-        | Other Evaluated Products Lists | NSA NCSC UK CSEC Common Criteria | https://nsa.gov\
-        \ https://ncsc.gov.uk/ https://cse-cst.gc.ca https://commoncriteriaportal.org/products\n\
+        | Other Evaluated Products Lists | NSA\nNCSC UK\nCSEC\nCommon Criteria | https://nsa.gov\n\
+        https://ncsc.gov.uk/\nhttps://cse-cst.gc.ca\nhttps://commoncriteriaportal.org/products\n\
         Archiving of information\n| Public Records Act 2005 (as amended) | Archives\
-        \ New Zealand Parliamentary Counsel Office | https://archives.govt.nz https://legislation.govt.nz/\n\
+        \ New Zealand\nParliamentary Counsel Office | https://archives.govt.nz\nhttps://legislation.govt.nz/\n\
         | Archives, Culture, and Heritage Reform Act 2000 (as amended) | Parliamentary\
         \ Counsel Office | https://legislation.govt.nz/\nBusiness continuity\nISO\
         \ 22301:2019 | Security and Resilience - Business Continuity Management Systems\
@@ -999,8 +998,8 @@ objects:
         \ Collection, Acquisition and Preservation of Digital Evidence | ISO | https://www.iso.org/standard/44381.html\n\
         Personnel security\nPSR | Protective Security Requirements | NZSIS | https://protectivesecurity.govt.nz/personnel-security/\n\
         Physical security\nPSR | Protective Security Requirements | NZSIS | https://protectivesecurity.govt.nz/physical-security/\n\
-        Privacy requirements\n| Privacy Act 2020 | Office of The Privacy Commissioner\
-        \ Parliamentary Counsel Office | https://privacy.org.nz https://legislation.govt.nz/\n\
+        Privacy requirements\n| Privacy Act 2020 | Office of The Privacy Commissioner\n\
+        Parliamentary Counsel Office | https://privacy.org.nz\nhttps://legislation.govt.nz/\n\
         | Privacy advice, guidance and tools to help government agencies improve their\
         \ privacy capability and maturity. | GCPO | https://digital.govt.nz/standards-and-guidance/privacy-security-and-risk/privacy/\n\
         Risk management\nISO 31000:2018 | Risk Management -- Guidelines | ISO | https://www.iso.org/standard/65694.html\n\
@@ -2030,7 +2029,9 @@ objects:
 
         Office of the Auditor-General | https://oag.parliament.nz/
 
-        Department of Internal Affairs | https://dia.govt.nz https://digital.govt.nz
+        Department of Internal Affairs | https://dia.govt.nz
+
+        https://digital.govt.nz
 
         Department of Prime Minister and Cabinet | https://dpmc.govt.nz
 
@@ -2147,10 +2148,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV4, GOV5, INFOSEC1, INFOSEC2, PERSEC1, PERSEC2,
-        PERSEC3, and PERSEC4 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Personnel security (PERSEC) | Protective
-        Security Requirements'
+        PERSEC3, and PERSEC4 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Personnel security (PERSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:2.2:4
       assessable: false
       depth: 3
@@ -2613,10 +2617,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV4, GOV5, INFOSEC1, INFOSEC2, PERSEC1, PERSEC2,
-        PERSEC3 and PERSEC4 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Personnel security (PERSEC) | Protective
-        Security Requirements'
+        PERSEC3 and PERSEC4 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Personnel security (PERSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:2.3:5
       assessable: false
       depth: 3
@@ -3014,12 +3021,14 @@ objects:
 
         Reference | Title | Publisher | Source
 
-        | Getting Ready for Post-Quantum Cryptography | NIST National Institute for
-        Standards and Technology | https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04282021.pdf
+        | Getting Ready for Post-Quantum Cryptography | NIST
+
+        National Institute for Standards and Technology | https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04282021.pdf
         [PDF, 401 KB]
 
-        | Post-Quantum Cryptography Project (NIST) | NIST National Institute for Standards
-        and Technology | https://csrc.nist.gov/projects/post-quantum-cryptography
+        | Post-Quantum Cryptography Project (NIST) | NIST
+
+        National Institute for Standards and Technology | https://csrc.nist.gov/projects/post-quantum-cryptography
 
         | Post-Quantum Cryptography | Department of Homeland Security (US DHS) | https://dhs.gov/quantum
 
@@ -4727,12 +4736,12 @@ objects:
       depth: 5
       parent_urn: urn:defend:risk:req_node:nzism-v4:3.4:2:4
       ref_id: 3.4.10
-      description: "Title | Publisher | Source\nISO: 27001:2022 assignment of information\
+      description: "Title | Publisher | Source\nISO: 27001:2022\nassignment of information\
         \ security responsibilities | ISO | ISO/IEC 27001:2022 - Information security\
-        \ management systems\nISO: 27014:2020 governance of information security |\
-        \ ISO | ISO/IEC 27014:2020 - Information security, cybersecurity and privacy\
-        \ protection \u2014 Governance of information security Note due to be replaced\
-        \ by ISO/IEC FDIS 27014\nNIST CSF 2.0 executive cyber governance and accountability\
+        \ management systems\nISO: 27014:2020\ngovernance of information security\
+        \ | ISO | ISO/IEC 27014:2020 - Information security, cybersecurity and privacy\
+        \ protection \u2014 Governance of information security\nNote due to be replaced\
+        \ by ISO/IEC FDIS 27014\nNIST CSF 2.0\nexecutive cyber governance and accountability\
         \ | NIST | Cybersecurity Framework | NIST"
     - urn: urn:defend:risk:req_node:nzism-v4:3.4:3
       assessable: false
@@ -9950,13 +9959,16 @@ objects:
 
         Reference | Title | Source
 
-        PSR Mandatory Requirements | The policy framework The 20 mandatory requirements
-        that mandated government agencies must follow and other organisations should
-        consider as best practice | The policy framework | Protective Security Requirements
+        PSR Mandatory Requirements | The policy framework
 
-        PSR Guidance | Assurance Framework Information to help your organisation assess,
-        assure, and report on your security capability maturity | Assurance Framework
-        | Protective Security Requirements'
+        The 20 mandatory requirements that mandated government agencies must follow
+        and other organisations should consider as best practice | The policy framework
+        | Protective Security Requirements
+
+        PSR Guidance | Assurance Framework
+
+        Information to help your organisation assess, assure, and report on your security
+        capability maturity | Assurance Framework | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:4.1:5
       assessable: false
       depth: 3
@@ -10706,8 +10718,9 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, GOV8, INFOSEC1, INFOSEC2, INFOSEC3 and
-        INFOSEC4 | Security governance (GOV) | Protective Security Requirements Information
-        security (INFOSEC) | Protective Security Requirements
+        INFOSEC4 | Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
 
         PSR Requirements Sections | Information to help your organisation assess,
         assure, and report on your security capability maturity | Assurance Framework
@@ -11133,8 +11146,9 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, GOV8, INFOSEC1, INFOSEC2, INFOSEC3 and
-        INFOSEC4 | Security governance (GOV) | Protective Security Requirements Information
-        security (INFOSEC) | Protective Security Requirements
+        INFOSEC4 | Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
 
         PSR requirements sections | Information to help your organisation assess,
         assure, and report on your security capability maturity | Assurance Framework
@@ -12353,8 +12367,9 @@ objects:
         National Cyber Security Centre UK | Making Principles Based Assurance a reality
         | Making Principles Based Assurance a reality | National Cyber Security Centre
 
-        Australian Signal Directorate | Essentials wordmark Implementation planning
-        guide | Implementation planning guide | cyber.gov.au'
+        Australian Signal Directorate | Essentials wordmark
+
+        Implementation planning guide | Implementation planning guide | cyber.gov.au'
     - urn: urn:defend:risk:req_node:nzism-v4:4.7:4
       assessable: false
       depth: 3
@@ -12669,7 +12684,11 @@ objects:
         Title | Abbreviation | Reference
 
         Information Security Policy (incorporates the vulnerability disclosure policy)
-        | SecPol VDP | 5.1.7 5.9
+        | SecPol
+
+        VDP | 5.1.7
+
+        5.9
 
         Systems Architecture | - | 5.1.8
 
@@ -12702,10 +12721,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV4, GOV5, INFOSEC1, INFOSEC2, PERSEC1, PERSEC2,
-        PERSEC3 and PERSEC4 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Personnel security (PERSEC) | Protective
-        Security Requirements'
+        PERSEC3 and PERSEC4 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Personnel security (PERSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:5.1:4
       assessable: false
       depth: 3
@@ -13807,14 +13829,17 @@ objects:
         s SOPs.\nTopic | Procedures to be included\nAccess control | Implementing\
         \ access rights to applications and data.\nConfiguration control | Implementing\
         \ changes to the system software or configurations.\nSystem backup and recovery\
-        \ | Backing up data, including audit logs.\n| Securing backup tapes.\n| Recovering\
-        \ from system failures.\nUser account management | Adding and removing system\
-        \ users.\n| Setting system user privileges.\n| Cleaning up directories and\
-        \ files when a system user departs or changes roles.\nIncident response |\
-        \ Detecting, reporting and managing potential information security incidents.\n\
-        | Establishing the cause of any information security incident, whether accidental\
-        \ or deliberate.\n| Actions to be taken to recover and minimise the exposure\
-        \ from information security incident.\n| Additional actions to prevent reoccurrence."
+        \ | Backing up data, including audit logs.\nSystem backup and recovery | Securing\
+        \ backup tapes.\nSystem backup and recovery | Recovering from system failures.\n\
+        User account management | Adding and removing system users.\nUser account\
+        \ management | Setting system user privileges.\nUser account management |\
+        \ Cleaning up directories and files when a system user departs or changes\
+        \ roles.\nIncident response | Detecting, reporting and managing potential\
+        \ information security incidents.\nIncident response | Establishing the cause\
+        \ of any information security incident, whether accidental or deliberate.\n\
+        Incident response | Actions to be taken to recover and minimise the exposure\
+        \ from information security incident.\nIncident response | Additional actions\
+        \ to prevent reoccurrence."
       implementation_groups:
       - all-classifications-should
     - urn: urn:defend:risk:req_node:nzism-v4:5.5:3:4
@@ -14493,20 +14518,20 @@ objects:
         \ of the detailed description a summary opinion regarding the effectiveness\
         \ of the controls in place at the data centre or service organisation is provided.\n\
         SOC Reports Summary\nReport | Standards | Content | Audience\nSOC1 \u2013\
-        \ Type 1 | ISAE (NZ) 3402/ SAE 3150 or SSAE 16/AT 801 | Internal controls\
+        \ Type 1 | ISAE (NZ) 3402/\nSAE 3150\nor\nSSAE 16/AT 801 | Internal controls\
         \ over financial reporting at a point in time. | User auditors, organisation\
-        \ finance team, management.\nSOC1 \u2013 Type 2 | ISAE (NZ) 3402/ SAE 3150\
-        \ or SSAE 16/AT 801 | Internal controls over financial reporting over a specified\
+        \ finance team, management.\nSOC1 \u2013 Type 2 | ISAE (NZ) 3402/\nSAE 3150\n\
+        or\nSSAE 16/AT 801 | Internal controls over financial reporting over a specified\
         \ time period, minimum 6 months. | User auditors, organisation finance team,\
-        \ management.\nSOC2 \u2013 Type 1 | ISAE (NZ) 3000/ SAE 3150 or AT 101 | Security,\
-        \ availability, processing integrity, confidentiality and privacy controls\
-        \ at a point in time. | Management, regulators, third parties under Non-Disclosure\
-        \ Agreement.\nSOC2 \u2013 Type 2 | ISAE (NZ) 3000/ SAE 3150 or AT 101 | Security,\
-        \ availability, processing integrity, confidentiality, privacy controls and\
-        \ operating effectiveness over a specified time period, minimum 6 months.\
-        \ | Management, regulators, third parties under Non-Disclosure Agreement.\n\
-        SOC3 | ISAE (NZ) 3000/ SAE 3150 or AT 101 | Security, availability, processing\
-        \ integrity, confidentiality, privacy controls and operating effectiveness.\
+        \ management.\nSOC2 \u2013 Type 1 | ISAE (NZ) 3000/\nSAE 3150\nor\nAT 101\
+        \ | Security, availability, processing integrity, confidentiality and privacy\
+        \ controls at a point in time. | Management, regulators, third parties under\
+        \ Non-Disclosure Agreement.\nSOC2 \u2013 Type 2 | ISAE (NZ) 3000/\nSAE 3150\n\
+        or\nAT 101 | Security, availability, processing integrity, confidentiality,\
+        \ privacy controls and operating effectiveness over a specified time period,\
+        \ minimum 6 months. | Management, regulators, third parties under Non-Disclosure\
+        \ Agreement.\nSOC3 | ISAE (NZ) 3000/\nSAE 3150\nor\nAT 101 | Security, availability,\
+        \ processing integrity, confidentiality, privacy controls and operating effectiveness.\
         \ | Public/general use version of SOC 2, excludes details of testing. Is less\
         \ detailed and has less technical content than a SOC 2 report."
     - urn: urn:defend:risk:req_node:nzism-v4:5.8:3:9
@@ -14965,8 +14990,8 @@ objects:
         \ Government | https://www.fedramp.gov/documents-templates/\n| Controls and\
         \ Assurance in the Cloud Using COBIT 5 | ISACA | Store - Controls & Assurance\
         \ in the Cloud: Using COBIT 5 | Digital | English - ISACA Portal\n| IIA Position\
-        \ Paper: THE THREE LINES OF DEFENSE IN EFFECTIVE RISK MANAGEMENT AND CONTROL\
-        \ JANUARY 2013 | IIA | 121691 PROF-Position Paper 3 Lines of Defense_Digital\
+        \ Paper:\nTHE THREE LINES OF DEFENSE\nIN EFFECTIVE RISK MANAGEMENT\nAND CONTROL\n\
+        JANUARY 2013 | IIA | 121691 PROF-Position Paper 3 Lines of Defense_Digital\
         \ Version_CX.indd (theiia.fi)"
     - urn: urn:defend:risk:req_node:nzism-v4:5.8:7
       assessable: false
@@ -15401,9 +15426,11 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, INFOSEC1, INFOSEC2, INFOSEC3 and INFOSEC4
-        | Home | Protective Security Requirements Security governance (GOV) | Protective
-        Security Requirements Information security (INFOSEC) | Protective Security
-        Requirements'
+        | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:5.9:5
       assessable: false
       depth: 3
@@ -15672,12 +15699,17 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, INFOSEC1, INFOSEC2, INFOSEC3 and INFOSEC4
-        | Home | Protective Security Requirements Security governance (GOV) | Protective
-        Security Requirements Information security (INFOSEC) | Protective Security
-        Requirements
+        | Home | Protective Security Requirements
 
-        PSR requirements sections | Self-assessment & reporting Protective security
-        measures | Self-assessment and reporting | Protective Security Requirements
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        PSR requirements sections | Self-assessment & reporting
+
+        Protective security measures | Self-assessment and reporting | Protective
+        Security Requirements
+
         Complying with the Protective Security Requirements | Protective Security
         Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:6.1:5
@@ -16091,12 +16123,17 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, INFOSEC1, INFOSEC2, INFOSEC3 and INFOSEC4
-        | Home | Protective Security Requirements Security governance (GOV) | Protective
-        Security Requirements Information security (INFOSEC) | Protective Security
-        Requirements
+        | Home | Protective Security Requirements
 
-        PSR requirements sections | Self assessment & reporting Protective security
-        measures | Self-assessment and reporting | Protective Security Requirements
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        PSR requirements sections | Self assessment & reporting
+
+        Protective security measures | Self-assessment and reporting | Protective
+        Security Requirements
+
         Complying with the Protective Security Requirements | Protective Security
         Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:6.3:4
@@ -16335,9 +16372,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, GOV7, INFOSEC1 and PHYSEC1 | Home | Protective
-        Security Requirements Security governance (GOV) | Protective Security Requirements
-        Information security (INFOSEC) | Protective Security Requirements/ Physical
-        security (PHYSEC) | Protective Security Requirements'
+        Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements/
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:6.4:5
       assessable: false
       depth: 3
@@ -16558,7 +16599,10 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV6, GOV7, INFOSEC1 and INFOSEC4 | Home | Protective
-        Security Requirements Security governance (GOV) | Protective Security Requirements
+        Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
         Information security (INFOSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:7.1:5
       assessable: false
@@ -16972,9 +17016,11 @@ objects:
 
         Reference | Title | Publisher | Source
 
-        SP 800-61r3 April 2025 | Computer Security Incident Handling Guide, | NIST
-        | Incident Response Recommendations and Considerations for Cybersecurity Risk
-        Management: A CSF 2.0 Community Profile
+        SP 800-61r3
+
+        April 2025 | Computer Security Incident Handling Guide, | NIST | Incident
+        Response Recommendations and Considerations for Cybersecurity Risk Management:
+        A CSF 2.0 Community Profile
 
         SP 800-60 Volume 1 Revision 1 | Guide for Mapping Types of Information and
         Information Systems to Security Categories | NIST | SP 800-60 Vol. 1 Rev.
@@ -17833,8 +17879,8 @@ objects:
         \ is an essential part of the certification and accreditation process. The\
         \ authority and responsibility are listed in the table below:\nClassification\
         \ | Authority | Responsibility\nSECRET | CSO | Physical\nTOP SECRET | NZSIS\
-        \ | Physical\nTOP SECRET SCIF | GCSB | Network Infrastructure Technical Security\
-        \ Surveillance Counter Measures"
+        \ | Physical\nTOP SECRET SCIF | GCSB | Network Infrastructure\nTechnical Security\n\
+        Surveillance Counter Measures"
     - urn: urn:defend:risk:req_node:nzism-v4:8.1.6
       assessable: false
       depth: 5
@@ -17885,9 +17931,13 @@ objects:
 
         PSR Mandatory Requirements | GOV2, GOV6, GOV7, INFOSEC1, INFOSEC2, INFOSEC3,
         INFOSEC4, PHYSEC1, PHYSEC2, PHYSEC3 and PHYSEC4 | Home | Protective Security
-        Requirements Security governance (GOV) | Protective Security Requirements
-        Information security (INFOSEC) | Protective Security Requirements Physical
-        security (PHYSEC) | Protective Security Requirements'
+        Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:8.1:5
       assessable: false
       depth: 3
@@ -18945,10 +18995,13 @@ objects:
 
         Reference | Source
 
-        PSR Mandatory Requirements | Home | Protective Security Requirements Security
-        governance (GOV) | Protective Security Requirements Information security (INFOSEC)
-        | Protective Security Requirements Personnel security (PERSEC) | Protective
-        Security Requirements'
+        PSR Mandatory Requirements | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Personnel security (PERSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:9.1:4
       assessable: false
       depth: 3
@@ -19313,10 +19366,15 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV4, INFOSEC1, PERSEC1, PERSEC2, PERSEC3, PERSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Personnel security (PERSEC) | Protective
-        Security Requirements Physical security (PHYSEC) | Protective Security Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Personnel security (PERSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:9.2:4
       assessable: false
       depth: 3
@@ -20137,9 +20195,14 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV4, INFOSEC1, PERSEC1, PERSEC2, PHYSEC1 and
-        PHYSEC2 | Home | Protective Security Requirements Security governance (GOV)
-        | Protective Security Requirements Information security (INFOSEC) | Protective
-        Security Requirements Personnel security (PERSEC) | Protective Security Requirements
+        PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Personnel security (PERSEC) | Protective Security Requirements
+
         Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:9.4:4
       assessable: false
@@ -20831,26 +20894,26 @@ objects:
       parent_urn: urn:defend:risk:req_node:nzism-v4:10.1:3
       ref_id: 10.1.39
       description: "Fibre Standards:\nReference | Title | Publisher | Source\nAS/NZS\
-        \ 2967:2014 | Optical fibre communication cabling systems safety. Provides\
+        \ 2967:2014 | Optical fibre communication cabling systems safety.\nProvides\
         \ rules for safe practices in the handling, installation, testing, use and\
         \ disposal of optical fibre cabling and associated materials and equipment.\
         \ | Standards NZ | https://www.standards.govt.nz/shop/asnzs-29672014/\nISO/IEC\
-        \ 11801 | Information technology - Generic cabling for customer premises.\
-        \ Specifies general-purpose telecommunication cabling systems (structured\
-        \ cabling), including several classes of optical fibre interconnections. |\
-        \ ISO | https://www.iso.org/standard/66182.html\nIEC 60793 Series | Optical\
-        \ fibres. A list of all parts in the IEC 60793 series, published under the\
-        \ general title Optical fibres, can be found on the IEC website. | ISO | https://webstore.iec.ch/home\n\
-        IEC 60794 Series | Optical fibre cables. A list of all parts in the IEC 60794\
-        \ series, published under the general title Optical fibre cables, can be found\
-        \ on the IEC website. | ISO | https://webstore.iec.ch/home\nANSI/TIA-568-C.3\
-        \ | Optical Fibre Cabling Components | TIA | https://webstore.ansi.org\nANSI/TIA-598-D\
-        \ (Revision of TIA-598-C) July 2014 | Optical Fibre Cable Colour Coding This\
-        \ standard defines the recommended identification scheme or system for individual\
-        \ fibres, fibre units, and groups of fibre units within a cable structure.\
-        \ | TIA | https://webstore.ansi.org\nITU-T G.657 \u2013 659 series | Optical\
-        \ Fibre Cables Characteristics and recommendations for selection, use and\
-        \ installation. | ITU-T | https://www.itu.int/en/ITU-T/publications/Pages/recs.aspx"
+        \ 11801 | Information technology - Generic cabling for customer premises.\n\
+        Specifies general-purpose telecommunication cabling systems (structured cabling),\
+        \ including several classes of optical fibre interconnections. | ISO | https://www.iso.org/standard/66182.html\n\
+        IEC 60793 Series | Optical fibres.\nA list of all parts in the IEC 60793 series,\
+        \ published under the general title Optical fibres, can be found on the IEC\
+        \ website. | ISO | https://webstore.iec.ch/home\nIEC 60794 Series | Optical\
+        \ fibre cables.\nA list of all parts in the IEC 60794 series, published under\
+        \ the general title Optical fibre cables, can be found on the IEC website.\
+        \ | ISO | https://webstore.iec.ch/home\nANSI/TIA-568-C.3 | Optical Fibre Cabling\
+        \ Components | TIA | https://webstore.ansi.org\nANSI/TIA-598-D (Revision of\
+        \ TIA-598-C) July 2014 | Optical Fibre Cable Colour Coding\nThis standard\
+        \ defines the recommended identification scheme or system for individual fibres,\
+        \ fibre units, and groups of fibre units within a cable structure. | TIA |\
+        \ https://webstore.ansi.org\nITU-T G.657 \u2013 659 series | Optical Fibre\
+        \ Cables\nCharacteristics and recommendations for selection, use and installation.\
+        \ | ITU-T | https://www.itu.int/en/ITU-T/publications/Pages/recs.aspx"
     - urn: urn:defend:risk:req_node:nzism-v4:10.1:4
       assessable: false
       depth: 3
@@ -20892,9 +20955,11 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4, PHYSEC1
-        and PHYSEC2 | Home | Protective Security Requirements Information security
-        (INFOSEC) | Protective Security Requirements/ Physical security (PHYSEC) |
-        Protective Security Requirements'
+        and PHYSEC2 | Home | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements/
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:10.1:6
       assessable: false
       depth: 3
@@ -21392,8 +21457,9 @@ objects:
         Reference | Title | Publisher | Source
 
         NZCSS 400 | New Zealand Communications Security Standard No 400 (Document
-        classified CONFIDENTIAL) | GCSB | GCSB CONFIDENTIAL document available on
-        application to authorised personnel
+        classified CONFIDENTIAL) | GCSB | GCSB
+
+        CONFIDENTIAL document available on application to authorised personnel
 
         AS/NZS 3000:2007/Amdt 2:2012 | Electrical Installations (Known as the Australia/New
         Zealand Wiring Rules | Standards NZ | https://standards.govt.nz/'
@@ -22851,23 +22917,29 @@ objects:
         | ANSI | https://www.ansi.org
 
         PD IEC/TR 62691:2016 | Optical fibre cables. Guidelines to the installation
-        of optical fibre cables | International Electrotechnical Commission (IEC)
-        Available through Standards New Zealand | https://standards.govt.nz
+        of optical fibre cables | International Electrotechnical
+
+        Commission (IEC) Available through Standards New Zealand | https://standards.govt.nz
 
         PD IEC/TR 62362:2010 | Selection of optical fibre cable specifications relative
-        to mechanical, ingress, climatic or electromagnetic characteristics. Guidance
-        | International Electrotechnical Commission (IEC) Available through Standards
-        New Zealand | https://standards.govt.nz
+        to mechanical, ingress, climatic or electromagnetic characteristics.
+
+        Guidance | International Electrotechnical
+
+        Commission (IEC) Available through Standards New Zealand | https://standards.govt.nz
 
         IEC 60794-2-31 Ed. 2.0 b(2012) | Optical fibre cables - Part 2-31: Indoor
-        cables - Detailed specification for optical fibre ribbon cables for use in
-        premises cabling | International Electrotechnical Commission (IEC) Available
-        through Standards New Zealand | https://standards.govt.nz
+        cables - Detailed specification for optical fibre
+
+        ribbon cables for use in premises cabling | International Electrotechnical
+
+        Commission (IEC) Available through Standards New Zealand | https://standards.govt.nz
 
         IEC 60794-2-11 Ed. 2.0 b(2012) | Optical fibre cables - Part 2-11: Indoor
         optical fibre cables - Detailed specification for simplex and duplex cables
-        for use in premises cabling | International Electrotechnical Commission (IEC)
-        Available through Standards New Zealand | https://standards.govt.nz
+        for use in premises cabling | International Electrotechnical
+
+        Commission (IEC) Available through Standards New Zealand | https://standards.govt.nz
 
         AS/NZS 2967:2014 | Optical fibre communication cabling systems safety | Standards
         New Zealand | https://standards.govt.nz
@@ -22902,24 +22974,33 @@ objects:
         closures | British Standards Institution (BSI) Available through Standards
         New Zealand | https://standards.govt.nz
 
-        BS EN 60794-2-31:2013 | Optical fibre cables. Indoor cables. Detailed specification
-        for optical fibre ribbon cables for use in premises cabling | British Standards
-        Institution (BSI) Available through Standards New Zealand | https://standards.govt.nz
+        BS EN 60794-2-31:2013 | Optical fibre cables. Indoor cables. Detailed
 
-        BS EN 50411-2:2008 | Fibre organisers and closures to be used in optical fibre
-        communication systems. Product specifications. General and guidance for optical
-        fibre cable joint closures, protected microduct closures, and microduct connectors
+        specification for optical fibre ribbon cables for use in premises cabling
         | British Standards Institution (BSI) Available through Standards New Zealand
         | https://standards.govt.nz
 
-        BS EN 60794-2-30:2008 | Optical fibre cables. Indoor cables. Family specification
-        for ribbon cables | British Standards Institution (BSI) Available through
+        BS EN 50411-2:2008 | Fibre organisers and closures to be used in optical fibre
+
+        communication systems. Product specifications. General and guidance
+
+        for optical fibre cable joint closures, protected microduct closures, and
+
+        microduct connectors | British Standards Institution (BSI) Available through
         Standards New Zealand | https://standards.govt.nz
 
+        BS EN 60794-2-30:2008 | Optical fibre cables. Indoor cables. Family
+
+        specification for ribbon cables | British Standards Institution (BSI) Available
+        through Standards New Zealand | https://standards.govt.nz
+
         BS EN 60794-2-21:2012 | Optical fibre cables. Indoor optical fibre cables.
+
         Detailed specification for multi-fibre optical distribution cables for use
-        in premises cabling | British Standards Institution (BSI) Available through
-        Standards New Zealand | https://standards.govt.nz'
+        in
+
+        premises cabling | British Standards Institution (BSI) Available through Standards
+        New Zealand | https://standards.govt.nz'
     - urn: urn:defend:risk:req_node:nzism-v4:10.6:4
       assessable: false
       depth: 3
@@ -23428,9 +23509,11 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4, PHYSEC1
-        and PHYSEC2 | Home | Protective Security Requirements Information security
-        (INFOSEC) | Protective Security Requirements Physical security (PHYSEC) |
-        Protective Security Requirements'
+        and PHYSEC2 | Home | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:10.7:5
       assessable: false
       depth: 3
@@ -24150,7 +24233,7 @@ objects:
         RFC 6890 | Special-Purpose IP Address Registries | IETF | https://datatracker.ietf.org/doc/html/rfc6890\n\
         RFC 7371 | Updates to the IPv6 Multicast Addressing Architecture | IETF |\
         \ https://datatracker.ietf.org/doc/html/rfc7371\nRFC 7619 | The NULL Authentication\
-        \ Method in the Internet Key Exchange Protocol Version 2 (IKEv2) | IETF |\
+        \ Method\nin the Internet Key Exchange Protocol Version 2 (IKEv2) | IETF |\
         \ https://datatracker.ietf.org/doc/html/rfc7619\nRFC 8012 | Label Switched\
         \ Path (LSP) and Pseudowire (PW) Ping/Trace over MPLS Networks Using Entropy\
         \ Labels (ELs) | IETF | https://datatracker.ietf.org/doc/html/rfc8012\nRFC\
@@ -24447,7 +24530,7 @@ objects:
 
         Characteristic | Bluetooth BR/EDR | Bluetooth Low Energy
 
-        Prior to 4.1 | 4.1 onwards | Prior to 4.2 | 4.2 onwards
+        Characteristic | Prior to 4.1 | 4.1 onwards | Prior to 4.2 | 4.2 onwards
 
         RF Physical Channels | 79 channels with 1 MHz channel spacing | 40 channels
         with 2 MHz channel spacing
@@ -24460,10 +24543,17 @@ objects:
 
         Max Data Rate | 1-3 Mbps | 1 Mbps via GFSK modulation
 
-        Pairing Algorithm | Prior to 2.1: E21/E22/SAFER+ | P-256 Elliptic Curve, HMAC-SHA-256
-        | AES-128 | P-256 Elliptic Curve, AES-CMAC
+        Pairing Algorithm | Prior to 2.1:
 
-        2.1-4.0:P-192 Elliptic Curve9 HMAC-SHA-256
+        E21/E22/SAFER+ | P-256 Elliptic Curve, HMAC-SHA-256 | AES-128 | P-256 Elliptic
+        Curve, AES-CMAC
+
+        Pairing Algorithm | 2.1-4.0:P-192
+
+        Elliptic Curve9
+
+        HMAC-SHA-256 | P-256 Elliptic Curve, HMAC-SHA-256 | AES-128 | P-256 Elliptic
+        Curve, AES-CMAC
 
         Device Authentication Algorithm | E1/SAFER | HMAC-SHA-256 | AES-CCM10
 
@@ -24575,8 +24665,9 @@ objects:
 
         Reference | Publisher | Title
 
-        NIST 800-121, Rev.2, May 2017 (INCLUDES UPDATES AS OF 1-19-2022) | NIST |
-        Guide to Bluetooth Security (nist.gov)'
+        NIST 800-121, Rev.2, May 2017
+
+        (INCLUDES UPDATES AS OF 1-19-2022) | NIST | Guide to Bluetooth Security (nist.gov)'
     - urn: urn:defend:risk:req_node:nzism-v4:11.1:6
       assessable: false
       depth: 3
@@ -25006,8 +25097,9 @@ objects:
 
         Reference | Publisher | Title
 
-        NIST 800-121, Rev.2, May 2017 (INCLUDES UPDATES AS OF 1-19-2022) | NIST |
-        Guide to Bluetooth Security (nist.gov)'
+        NIST 800-121, Rev.2, May 2017
+
+        (INCLUDES UPDATES AS OF 1-19-2022) | NIST | Guide to Bluetooth Security (nist.gov)'
     - urn: urn:defend:risk:req_node:nzism-v4:11.2:4
       assessable: false
       depth: 3
@@ -25023,10 +25115,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV2, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Physical security (PHYSEC) | Protective Security
-        Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:11.2:5
       assessable: false
       depth: 3
@@ -25691,10 +25786,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV2, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Physical security (PHYSEC) | Protective Security
-        Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:11.4:4
       assessable: false
       depth: 3
@@ -25971,10 +26069,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV2, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Physical security (PHYSEC) | Protective Security
-        Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:11.5:4
       assessable: false
       depth: 3
@@ -25999,15 +26100,19 @@ objects:
         [PDF, 800 KB]
 
         | Privacy Act 2020 | Office of The Privacy Commissioner | https://privacy.org.nz/
+
         https://legislation.govt.nz/
 
         | The Health Insurance Portability and Accountability Act of 1996 (USA) |
         US Congress | https://www.gpo.gov/fdsys/pkg/PLAW-104publ191/html/PLAW-104publ191.htm
+
         https://www.hhs.gov/hipaa/index.html
 
         | Health Information Technology for Economic and Clinical Health Act (HITECH
         Act) (USA) | US Congress | https://www.gpo.gov/fdsys/pkg/FR-2013-01-25/pdf/2013-01073.pdf
-        [PDF, 881 KB] http://www.hhs.gov/hipaa/for-professionals/special-topics/HITECH-act-enforcement-interim-final-rule/index.html
+        [PDF, 881 KB]
+
+        http://www.hhs.gov/hipaa/for-professionals/special-topics/HITECH-act-enforcement-interim-final-rule/index.html
 
         | Technology, Media and Telecommunications Predictions, 2014 | Deloitte |
         https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Technology-Media-Telecommunications/gx-tmt-predictions-2014-interactive.pdf
@@ -27065,10 +27170,13 @@ objects:
         References | Title | Source
 
         PSR Mandatory Requirements | GOV2, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Physical security (PHYSEC) | Protective Security
-        Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:11.6:9
       assessable: false
       depth: 3
@@ -27854,9 +27962,10 @@ objects:
         is used to enhance the security and cryptographic performance of devices.
         SAMs are commonly found in devices needing to perform secure transactions,
         such as payment terminals. It can be used for cryptographic computation and
-        secure authentication against smart cards or contactless EMV cards. Physically
-        a SAM card can either be a separate component and plugged into a device when
-        required or incorporated into an integrated circuit.
+        secure authentication against smart cards or contactless EMV cards.
+
+        Physically a SAM card can either be a separate component and plugged into
+        a device when required or incorporated into an integrated circuit.
 
         Tag | The transponder in an RFID system, frequently found attached to an item
         or object to provide electronic identification.'
@@ -28107,29 +28216,55 @@ objects:
 
         Threat/Vulnerability | Mitigation
 
-        Interception of the RFID signals | Encryption of RF links Harden RFID elements
+        Interception of the RFID signals | Encryption of RF links
 
-        Implants | Physical security CCTV Tamper resistant readers
+        Harden RFID elements
+
+        Implants | Physical security
+
+        CCTV
+
+        Tamper resistant readers
 
         Cryptographic attacks | Use of approved cryptographic algorithms and protocols
-        Strong key management Incident detection and management Use of evaluated products
+
+        Strong key management
+
+        Incident detection and management
+
+        Use of evaluated products
 
         Replay Authentications | Robust Random Number Generation on readers
 
         Key extraction reader attacks through side channel analysis or fault injection
-        | Use of evaluated products with SAM chips Incident detection and management
+        | Use of evaluated products with SAM chips
 
-        Attack on authentication keys on the card | Key diversification Strong key
-        management Incident detection and management
+        Incident detection and management
+
+        Attack on authentication keys on the card | Key diversification
+
+        Strong key management
+
+        Incident detection and management
 
         Chip Hacking | Use of approved cryptographic algorithms and protocols on the
-        card Tamper protection Incident detection and management
+        card
 
-        Malware | Update and patching for all system components Incident detection
-        and management
+        Tamper protection
 
-        Backend systems | System hardening Update and patching for all system components
-        Intrusion detection Incident detection and management'
+        Incident detection and management
+
+        Malware | Update and patching for all system components
+
+        Incident detection and management
+
+        Backend systems | System hardening
+
+        Update and patching for all system components
+
+        Intrusion detection
+
+        Incident detection and management'
     - urn: urn:defend:risk:req_node:nzism-v4:11.7:2:6
       assessable: false
       depth: 4
@@ -29451,10 +29586,10 @@ objects:
         | National Information Assurance Partnership (NIAP) | NIAP | https://ww.niap-ccevs.org\n\
         | Government Rules of Sourcing | Ministry of Business Innovation & Employment\
         \ (MBIE) | Government Procurement Rules - Rules for sustainable and inclusive\
-        \ procurement \u200B\u200BGovernment Procurement Rules | New Zealand Government\
+        \ procurement\n\u200B\u200BGovernment Procurement Rules | New Zealand Government\
         \ Procurement and Property\n| Commonwealth Procurement Rules | Department\
         \ of Finance and deregulation (Financial Management Group) | Commonwealth\
-        \ Procurement Rules | Department of Finance https://www.finance.gov.au/sites/default/files/2022-06/CPRs\
+        \ Procurement Rules | Department of Finance\nhttps://www.finance.gov.au/sites/default/files/2022-06/CPRs\
         \ 1 July 2022.pdf"
     - urn: urn:defend:risk:req_node:nzism-v4:12.1:5
       assessable: false
@@ -29471,10 +29606,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV5, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements/ Physical security (PHYSEC) | Protective
-        Security Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements/
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:12.1:6
       assessable: false
       depth: 3
@@ -31280,13 +31418,14 @@ objects:
         \ Service Providers - Advice on Risk Management April 2009 | State Services\
         \ Commission | 1135964_1 (otago.ac.nz)\n| The new Government Rules of Sourcing\
         \ | Procurement.govt.NZ | \u200B\u200BGovernment Procurement Rules - Rules\
-        \ for sustainable and inclusive procurement Government Procurement Rules |\
-        \ New Zealand Government Procurement and Property\n| Government Rules of Sourcing\
-        \ - Rules for planning your procurement, approaching the market and contracting\
-        \ | Ministry of Business Innovation and Employment | Procurement | New Zealand\
-        \ Government Procurement and Property\nSP 800-161 | Special Publication, Supply\
-        \ Chain Risk Management | Computer Security Division, Information Technology\
-        \ Laboratory, National Institute of Standards and Technology (NIST) | http://csrc.nist.gov/publications/drafts/800-161/sp800_161_draft.pdf\
+        \ for sustainable and inclusive procurement\nGovernment Procurement Rules\
+        \ | New Zealand Government Procurement and Property\n| Government Rules of\
+        \ Sourcing - Rules for planning your procurement, approaching the market and\
+        \ contracting | Ministry of Business Innovation and Employment | Procurement\
+        \ | New Zealand Government Procurement and Property\nSP 800-161 | Special\
+        \ Publication, Supply Chain Risk Management | Computer Security Division,\
+        \ Information Technology Laboratory, National Institute of Standards and Technology\
+        \ (NIST) | http://csrc.nist.gov/publications/drafts/800-161/sp800_161_draft.pdf\
         \ [PDF, 3.1 MB]\nSP 800-53 Revision 4 | Special Publication, Security and\
         \ Privacy Controls for Federal Information Systems and Organizations | NIST\
         \ | http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf\
@@ -31298,8 +31437,8 @@ objects:
         \ Office | https://www.gov.uk/government/publications/government-ict-offshoring-international-sourcing-guidance\n\
         | Commonwealth Procurement Rules | Department of Finance and deregulation\
         \ (Financial Management Group) | Commonwealth Procurement Rules | Department\
-        \ of Finance https://www.finance.gov.au/sites/default/files/2022-06/CPRs 1\
-        \ July 2022.pdf\nISO 31000:2018 | Risk management \u2013 Guidelines | ISO\
+        \ of Finance\nhttps://www.finance.gov.au/sites/default/files/2022-06/CPRs\
+        \ 1 July 2022.pdf\nISO 31000:2018 | Risk management \u2013 Guidelines | ISO\
         \ | https://www.iso.org/standard/65694.html\nHB 231:2004 | Information Security\
         \ Risk Management Guidelines | Standards NZ | https://standards.govt.nz/shop/hb-2312004/\n\
         ISO Guide 73:2009 | Risk management - Vocabulary | ISO | https://www.iso.org/standard/44651.html\n\
@@ -31308,7 +31447,7 @@ objects:
         \ security, cybersecurity and privacy protection \u2014 Information security\
         \ controls | ISO/IEC | https://www.iso.org/standard/75652.html\nISO/IEC 27005:2012\
         \ | Information technology - Security Techniques - Information Security Risk\
-        \ Management | AS/NZS ISO/IEC | https://standards.govt.nz/shop/asnzs-isoiec-270052012/\n\
+        \ Management | AS/NZS\nISO/IEC | https://standards.govt.nz/shop/asnzs-isoiec-270052012/\n\
         ISO 28000:2007 | Specification for security management systems for the supply\
         \ chain | ISO | https://www.iso.org/standard/44641.html"
     - urn: urn:defend:risk:req_node:nzism-v4:12.7:4
@@ -31801,10 +31940,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Physical security (PHYSEC) | Protective Security
-        Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:13.1:5
       assessable: false
       depth: 3
@@ -32203,10 +32345,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Physical security (PHYSEC) | Protective Security
-        Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:13.2:5
       assessable: false
       depth: 3
@@ -32553,10 +32698,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Physical security (PHYSEC) | Protective Security
-        Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:13.3:4
       assessable: false
       depth: 3
@@ -33594,8 +33742,8 @@ objects:
         \ information and assets from creation to verified destruction. | CPNI\n|\
         \ Proposed amendments to National Environmental Standards for Air Quality:\
         \ Particulate matter and mercury emissions | Cabinet Paper June 2020 | https://environment.govt.nz/publications/approval-to-release-discussion-document-proposed-amendments-to-national-environmental-standards-for-air-quality-particulate-matter-and-mercury-emissions/\n\
-        | | Consultation document February 2020 | https://environment.govt.nz/publications/proposed-amendments-to-the-national-environmental-standards-for-air-quality-particulate-matter-and-mercury-emissions-consultation-document/\n\
-        | | Summary of submissions December 2020 | https://environment.govt.nz/publications/proposed-amendments-to-the-national-environmental-standards-for-air-quality-summary-of-submissions/\n\
+        | | Consultation document\nFebruary 2020 | https://environment.govt.nz/publications/proposed-amendments-to-the-national-environmental-standards-for-air-quality-particulate-matter-and-mercury-emissions-consultation-document/\n\
+        | | Summary of submissions\nDecember 2020 | https://environment.govt.nz/publications/proposed-amendments-to-the-national-environmental-standards-for-air-quality-summary-of-submissions/\n\
         | Guidelines and recommendations for WEEE reuse and recycling operators |\
         \ Ministry for the Environment | https://environment.govt.nz/publications/waste-electrical-and-electronic-equipment-guidance-for-collection-reuse-and-recycling/guidelines-and-recommendations-for-weee-reuse-and-recycling-operators/\n\
         | Overview of other WEEE good practice guidance/advice and standards | Ministry\
@@ -33675,8 +33823,8 @@ objects:
 
         Item | Destruction methods
 
-        Furnace/ Incinerator | Hammer mill | Disintegrator | Grinder/ Sander | Cutting
-        | Degausser
+        Item | Furnace/ Incinerator | Hammer mill | Disintegrator | Grinder/ Sander
+        | Cutting | Degausser
 
         Magnetic floppy disks | Yes | Yes | Yes | No | Yes | Yes
 
@@ -33808,7 +33956,11 @@ objects:
         Initial media or IT Equipment classification | Screen aperture size particles
         can pass through
 
-        Less than or equal to 3mm Treat as | Less than or equal to 6mm Treat as
+        Initial media or IT Equipment classification | Less than or equal to 3mm
+
+        Treat as | Less than or equal to 6mm
+
+        Treat as
 
         TOP SECRET | UNCLASSIFIED | RESTRICTED
 
@@ -34488,10 +34640,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV3, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
-        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements Physical security (PHYSEC) | Protective Security
-        Requirements'
+        PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:14.1:5
       assessable: false
       depth: 3
@@ -35627,7 +35782,7 @@ objects:
         \ Application Security - Application Security & Development A To Z | US Defense\
         \ Information Security Agency (DISA) | http://iase.disa.mil/stigs/app-security/app-security/Pages/index.aspx\n\
         | Writing Secure Code - Michael Howard and David LeBlanc | Microsoft Press\
-        \ | ISBN Book 978-0-7356-1722-3 ISBN eBook 978-0-7356-9146-9"
+        \ | ISBN Book 978-0-7356-1722-3\nISBN eBook 978-0-7356-9146-9"
     - urn: urn:defend:risk:req_node:nzism-v4:14.4:4
       assessable: false
       depth: 3
@@ -36020,10 +36175,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV2, GOV3, GOV4, INFOSEC1, INFOSEC2, INFOSEC3,
-        INFOSEC4, PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security
-        governance (GOV) | Protective Security Requirements Information security (INFOSEC)
-        | Protective Security Requirements Physical security (PHYSEC) | Protective
-        Security Requirements/'
+        INFOSEC4, PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements/'
     - urn: urn:defend:risk:req_node:nzism-v4:15.1:5
       assessable: false
       depth: 3
@@ -38003,12 +38161,21 @@ objects:
 
         Reference | Title | Source
 
-        PSR Mandatory Requirements | GOV5, GOV6, GOV7, INFOSEC1, INFOSEC2, INFOSEC3,
-        INFOSEC4, PERSEC1, PERSEC2, PERSEC3, PERSEC4, PHYSEC1, PHYSEC2 | Home | Protective
-        Security Requirements Security governance (GOV) | Protective Security Requirements
-        Information security (INFOSEC) | Protective Security Requirements Personnel
-        security (PERSEC) | Protective Security Requirements Physical security (PHYSEC)
-        | Protective Security Requirements'
+        PSR Mandatory Requirements | GOV5, GOV6, GOV7,
+
+        INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
+
+        PERSEC1, PERSEC2, PERSEC3, PERSEC4,
+
+        PHYSEC1, PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Personnel security (PERSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:16.1:5
       assessable: false
       depth: 3
@@ -40814,47 +40981,48 @@ objects:
 
         Database | System user access to the database.
 
-        | Attempted access that is denied.
+        Database | Attempted access that is denied.
 
-        | Changes to system user roles or database rights.
+        Database | Changes to system user roles or database rights.
 
-        | Addition of new system users, especially privileged users.
+        Database | Addition of new system users, especially privileged users.
 
-        | Modifications to the data.
+        Database | Modifications to the data.
 
-        | Modifications to the format or structure of the database.
+        Database | Modifications to the format or structure of the database.
 
         Network/operating system | Successful and failed attempts to logon and logoff.
 
-        | Changes to system administrator and system user accounts.
+        Network/operating system | Changes to system administrator and system user
+        accounts.
 
-        | Failed attempts to access data and system resources.
+        Network/operating system | Failed attempts to access data and system resources.
 
-        | Attempts to use special privileges.
+        Network/operating system | Attempts to use special privileges.
 
-        | Use of special privileges.
+        Network/operating system | Use of special privileges.
 
-        | System user or group management.
+        Network/operating system | System user or group management.
 
-        | Changes to the security policy.
+        Network/operating system | Changes to the security policy.
 
-        | Service failures and restarts.
+        Network/operating system | Service failures and restarts.
 
-        | System startup and shutdown.
+        Network/operating system | System startup and shutdown.
 
-        | Changes to system configuration data.
+        Network/operating system | Changes to system configuration data.
 
-        | Access to sensitive data and processes.
+        Network/operating system | Access to sensitive data and processes.
 
-        | Data import/export operations.
+        Network/operating system | Data import/export operations.
 
         Web application | System user access to the Web application.
 
-        | Attempted access that is denied.
+        Web application | Attempted access that is denied.
 
-        | System user access to the Web documents.
+        Web application | System user access to the Web documents.
 
-        | Search engine queries initiated by system users.'
+        Web application | Search engine queries initiated by system users.'
       implementation_groups:
       - all-classifications-should
     - urn: urn:defend:risk:req_node:nzism-v4:16.6.10.c.02
@@ -43673,7 +43841,9 @@ objects:
         Disallow the use of SSH version 1 | Protocol 2
 
         On machines with multiple interfaces, configure the SSH daemon to listen only
-        on the required interfaces | ListenAddress xxx.xxx.xxx.xxx
+        on the required interfaces | ListenAddress
+
+        xxx.xxx.xxx.xxx
 
         Disable connection forwarding | AllowTCPForwarding no
 
@@ -43683,8 +43853,9 @@ objects:
 
         Disable host-based authentication | HostbasedAuthentication no
 
-        Disable rhosts-based authentication | RhostsAuthentication no IgnoreRhosts
-        yes
+        Disable rhosts-based authentication | RhostsAuthentication no
+
+        IgnoreRhosts yes
 
         Do not allow empty passwords | PermitEmptyPasswords no
 
@@ -44912,13 +45083,13 @@ objects:
         \ references:\nTitle | Publisher | Description and source\nCommon key management\
         \ system models for the cloud | CRYPTOMATHIC | Explains the four primary cloud\
         \ KMS pattern combinations, and their suitability depending on an organisation\u2019\
-        s requirements. Common Key Management System Models for the Cloud (cryptomathic.com)\n\
+        s requirements.\nCommon Key Management System Models for the Cloud (cryptomathic.com)\n\
         Options for key management in the cloud | CSA | Provides guidance and description\
-        \ around different key management patterns. https://cloudsecurityalliance.org/blog/2022/03/24/ownership-control-and-possession-options-for-key-management-in-the-cloud/\n\
+        \ around different key management patterns.\nhttps://cloudsecurityalliance.org/blog/2022/03/24/ownership-control-and-possession-options-for-key-management-in-the-cloud/\n\
         Choosing and configuring a KMS for secure key management in the cloud | NCSC/UK\
         \ | How to choose, use, and configure cloud services safely and what security\
-        \ risks need to be considered. Choosing and configuring a KMS for secure key\
-        \ management... - NCSC.GOV.UK\nISO/IEC 11770 Information Technology \u2013\
+        \ risks need to be considered.\nChoosing and configuring a KMS for secure\
+        \ key management... - NCSC.GOV.UK\nISO/IEC 11770\nInformation Technology \u2013\
         \ Security Techniques \u2013 Key Management | ISO / IEC | ISO/IEC 11770-1:2010\
         \ - Information technology \u2014 Security techniques \u2014 Key management\
         \ \u2014 Part 1: Framework\nGuidelines for Cryptographic Key Management |\
@@ -45020,11 +45191,23 @@ objects:
         Topic | Content
 
         Objectives | Objectives of the cryptographic system and KMP, including organisational
-        aims. Refer to relevant NZCSIs.
+        aims.
 
-        System description | The environment. Maximum classification of information
-        protected. Topology diagram(s) and description of the cryptographic system
-        topology including data flows. The use of keys. Key algorithm. Key length.
+        Refer to relevant NZCSIs.
+
+        System description | The environment.
+
+        Maximum classification of information protected.
+
+        Topology diagram(s) and description of the cryptographic system topology including
+        data flows.
+
+        The use of keys.
+
+        Key algorithm.
+
+        Key length.
+
         Key lifetime.
 
         Roles and administrative responsibilities | Documents roles and responsibilities,
@@ -45032,27 +45215,55 @@ objects:
         record keeper, cloud service provider, and auditor.
 
         Accounting | How accounting will be undertaken for the cryptographic system.
-        What records will be maintained. How records will be audited.
 
-        Classification | Classification of the cryptographic system hardware. Classification
-        of cryptographic system software. Classification of the cryptographic system
-        documentation.
+        What records will be maintained.
+
+        How records will be audited.
+
+        Classification | Classification of the cryptographic system hardware.
+
+        Classification of cryptographic system software.
+
+        Classification of the cryptographic system documentation.
 
         Information security incidents | A description of the conditions under which
-        compromise of key material should be declared. References to procedures to
-        be followed when reporting and dealing with information security incidents.
+        compromise of key material should be declared.
 
-        Key management | Who generates keys. How keys are delivered. How keys are
-        received. Key distribution, including local, remote and central. How keys
-        are installed. How keys are transferred. How keys are stored. How keys are
-        recovered. How keys are revoked. How keys are destroyed. Each time key information
-        or material is accessed, details are captured in logs. Approved access lists
-        to cryptographic keys.
+        References to procedures to be followed when reporting and dealing with information
+        security incidents.
+
+        Key management | Who generates keys.
+
+        How keys are delivered.
+
+        How keys are received.
+
+        Key distribution, including local, remote and central.
+
+        How keys are installed.
+
+        How keys are transferred.
+
+        How keys are stored.
+
+        How keys are recovered.
+
+        How keys are revoked.
+
+        How keys are destroyed.
+
+        Each time key information or material is accessed, details are captured in
+        logs.
+
+        Approved access lists to cryptographic keys.
 
         Maintenance | Maintaining the cryptographic system software and hardware.
+
         Destroying equipment and media.
 
-        References | Vendor documentation. Related policies.'
+        References | Vendor documentation.
+
+        Related policies.'
       implementation_groups:
       - all-classifications-should
     - urn: urn:defend:risk:req_node:nzism-v4:17.9:4:3
@@ -45541,8 +45752,9 @@ objects:
         Reference | Title | Publisher | Source
 
         | Payment Card Industry (PCI) Hardware Security Module (HSM) - Security Requirements
-        | PCI | Official PCI Security Standards Council Site - Document PCI HSM Frequently
-        Asked Questions (pcisecuritystandards.org)
+        | PCI | Official PCI Security Standards Council Site - Document
+
+        PCI HSM Frequently Asked Questions (pcisecuritystandards.org)
 
         FIPS PUB 140-2 | FIPS PUB 140-2 Security Requirements for Cryptographic Modules
         | NIST | FIPS 140-2, Security Requirements for Cryptographic Modules | CSRC
@@ -45721,9 +45933,11 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV5, GOV6, INFOSEC1, INFOSEC2, INFOSEC3 and
-        INFOSEC4 | Home | Protective Security Requirements Security governance (GOV)
-        | Protective Security Requirements Information security (INFOSEC) | Protective
-        Security Requirements/'
+        INFOSEC4 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements/'
     - urn: urn:defend:risk:req_node:nzism-v4:18.1:4
       assessable: false
       depth: 3
@@ -46168,8 +46382,9 @@ objects:
         RFC 5281 | EAP-TTLS specification | IETF | https://datatracker.ietf.org/doc/html/rfc5281
 
         | Payment Card Industry (PCI) Hardware Security Module (HSM) - Security Requirements
-        | PCI | Official PCI Security Standards Council Site - Document PCI HSM Frequently
-        Asked Questions (pcisecuritystandards.org)
+        | PCI | Official PCI Security Standards Council Site - Document
+
+        PCI HSM Frequently Asked Questions (pcisecuritystandards.org)
 
         FIPS PUB 140-2 | FIPS PUB 140-2 - Security Requirements for Cryptographic
         Modules | NIST | FIPS 140-2, Security Requirements for Cryptographic Modules
@@ -48126,9 +48341,10 @@ objects:
 
         | OpenID Connect | OpenID Foundation | https://openid.net/connect/
 
-        | New Zealand Security Assertion Messaging Standard | NZ Government Department
-        of internal affairs | New Zealand Security Assertion Messaging Standard |
-        NZ Digital government'
+        | New Zealand Security Assertion Messaging Standard | NZ Government
+
+        Department of internal affairs | New Zealand Security Assertion Messaging
+        Standard | NZ Digital government'
     - urn: urn:defend:risk:req_node:nzism-v4:18.4:5
       assessable: false
       depth: 3
@@ -49361,7 +49577,7 @@ objects:
         ISO/IEC 27033-4:2014 | Information technology -- Security techniques -- Network\
         \ security -- Part 4: Securing communications between networks using security\
         \ gateways | ISO | https://www.iso.org/standard/51583.html\nISO/IEC 7498-1:1994\
-        \ | The OSI model Information Technology \u2013 Open Systems Interconnection:\
+        \ | The OSI model\nInformation Technology \u2013 Open Systems Interconnection:\
         \ The Basic Model | ISO | https://www.iso.org/standard/20269.html\nNIST Special\
         \ Publication 800-41, September 2009 | Guidelines on Firewalls and Firewall\
         \ Policy | NIST | https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41r1.pdf\
@@ -49381,9 +49597,11 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV5, GOV6, INFOSEC1, INFOSEC2, INFOSEC3 and
-        INFOSEC4 | Home | Protective Security Requirements Security governance (GOV)
-        | Protective Security Requirements Information security (INFOSEC) | Protective
-        Security Requirements'
+        INFOSEC4 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:19.1:5
       assessable: false
       depth: 3
@@ -50080,7 +50298,9 @@ objects:
         Reference | Title | Publisher | Source
 
         | Cross Domain Solutions | ASD | Introduction to Cross Domain Solutions |
-        Cyber.gov.au Fundamentals of Cross Domain Solutions | Cyber.gov.au
+        Cyber.gov.au
+
+        Fundamentals of Cross Domain Solutions | Cyber.gov.au
 
         | Security principles for Cross Domain Solution | NCSC UK | Security principles
         for cross domain solutions - NCSC.GOV.UK
@@ -50090,12 +50310,16 @@ objects:
 
         Sse-100-1 | Information Assurance Guidance For Systems Based On A Security
         Real-Time Operating System Systems Security Engineering | NSA | Available
-        at: National Security Agency Information Assurance Guidance for Systems Based
+        at:
+
+        National Security Agency Information Assurance Guidance for Systems Based
         on a Security Real-Time Operating System: Systems Security Engineering: National
         Security Agency: 9781508545705: Amazon.com: Books
 
-        | Solving the Cross-Domain Conundrum, Colonel Bernard F. Koelsch United States
-        Army, 2013 | US Army War College | ADA589325.pdf (dtic.mil)
+        | Solving the Cross-Domain Conundrum,
+
+        Colonel Bernard F. Koelsch United States Army, 2013 | US Army War College
+        | ADA589325.pdf (dtic.mil)
 
         | Inside Microsoft 365 Defender: Solving cross-domain security incidents through
         the power of correlation analytics - Microsoft Security Blog | Microsoft |
@@ -50491,45 +50715,46 @@ objects:
 
         Your network | Their network | You require | They require
 
-        RESTRICTED and below | | UNCLASSIFIED | EAL4 firewall | N/A
+        RESTRICTED and below | UNCLASSIFIED | EAL4 firewall | N/A
 
-        RESTRICTED | EAL2 or PP firewall | EAL2 or PP firewall
+        RESTRICTED and below | RESTRICTED | EAL2 or PP firewall | EAL2 or PP firewall
 
-        CONFIDENTIAL | EAL2 or PP firewall | EAL4 firewall
+        RESTRICTED and below | CONFIDENTIAL | EAL2 or PP firewall | EAL4 firewall
 
-        SECRET | EAL2 or PP firewall | EAL4 firewall
+        RESTRICTED and below | SECRET | EAL2 or PP firewall | EAL4 firewall
 
-        TOP SECRET | EAL2 or PP firewall | Consultation with GCSB
+        RESTRICTED and below | TOP SECRET | EAL2 or PP firewall | Consultation with
+        GCSB
 
-        CONFIDENTIAL | | UNCLASSIFIED | Consultation with GCSB | N/A
+        CONFIDENTIAL | UNCLASSIFIED | Consultation with GCSB | N/A
 
-        RESTRICTED | EAL4 firewall | EAL2 or PP firewall
+        CONFIDENTIAL | RESTRICTED | EAL4 firewall | EAL2 or PP firewall
 
-        CONFIDENTIAL | EAL2 or PP firewall | EAL2 or PP firewall
+        CONFIDENTIAL | CONFIDENTIAL | EAL2 or PP firewall | EAL2 or PP firewall
 
-        SECRET | EAL2 or PP firewall | EAL4 firewall
+        CONFIDENTIAL | SECRET | EAL2 or PP firewall | EAL4 firewall
 
-        TOP SECRET | EAL2 or PP firewall | Consultation with GCSB
+        CONFIDENTIAL | TOP SECRET | EAL2 or PP firewall | Consultation with GCSB
 
-        SECRET | | UNCLASSIFIED | Consultation with GCSB | N/A
+        SECRET | UNCLASSIFIED | Consultation with GCSB | N/A
 
-        RESTRICTED | EAL4 firewall | EAL2 or PP firewall
+        SECRET | RESTRICTED | EAL4 firewall | EAL2 or PP firewall
 
-        CONFIDENTIAL | EAL4 firewall | EAL2 or PP firewall
+        SECRET | CONFIDENTIAL | EAL4 firewall | EAL2 or PP firewall
 
-        SECRET | EAL2 or PP firewall | EAL2 or PP firewall
+        SECRET | SECRET | EAL2 or PP firewall | EAL2 or PP firewall
 
-        TOP SECRET | EAL2 or PP firewall | EAL4 firewall
+        SECRET | TOP SECRET | EAL2 or PP firewall | EAL4 firewall
 
-        TOP SECRET | | UNCLASSIFIED | Consultation with GCSB | N/A
+        TOP SECRET | UNCLASSIFIED | Consultation with GCSB | N/A
 
-        RESTRICTED | Consultation with GCSB | EAL2 or PP firewall
+        TOP SECRET | RESTRICTED | Consultation with GCSB | EAL2 or PP firewall
 
-        CONFIDENTIAL | Consultation with GCSB | EAL2 or PP firewall
+        TOP SECRET | CONFIDENTIAL | Consultation with GCSB | EAL2 or PP firewall
 
-        SECRET | EAL4 firewall | EAL2 or PP firewall
+        TOP SECRET | SECRET | EAL4 firewall | EAL2 or PP firewall
 
-        TOP SECRET | EAL4 firewall | EAL4 firewall'
+        TOP SECRET | TOP SECRET | EAL4 firewall | EAL4 firewall'
       implementation_groups:
       - all-classifications-must
     - urn: urn:defend:risk:req_node:nzism-v4:19.3.8.c.04
@@ -50677,33 +50902,33 @@ objects:
 
         High network | Low network | You require
 
-        RESTRICTED | | UNCLASSIFIED | EAL2 or PP diode
+        RESTRICTED | UNCLASSIFIED | EAL2 or PP diode
 
-        RESTRICTED | EAL2 or PP diode
+        RESTRICTED | RESTRICTED | EAL2 or PP diode
 
-        CONFIDENTIAL | | UNCLASSIFIED | high assurance diode
+        CONFIDENTIAL | UNCLASSIFIED | high assurance diode
 
-        RESTRICTED | high assurance diode
+        CONFIDENTIAL | RESTRICTED | high assurance diode
 
-        CONFIDENTIAL | high assurance diode
+        CONFIDENTIAL | CONFIDENTIAL | high assurance diode
 
-        SECRET | | UNCLASSIFIED | high assurance diode
+        SECRET | UNCLASSIFIED | high assurance diode
 
-        RESTRICTED | high assurance diode
+        SECRET | RESTRICTED | high assurance diode
 
-        CONFIDENTIAL | high assurance diode
+        SECRET | CONFIDENTIAL | high assurance diode
 
-        SECRET | high assurance diode
+        SECRET | SECRET | high assurance diode
 
-        TOP SECRET | | UNCLASSIFIED | high assurance diode
+        TOP SECRET | UNCLASSIFIED | high assurance diode
 
-        RESTRICTED | high assurance diode
+        TOP SECRET | RESTRICTED | high assurance diode
 
-        CONFIDENTIAL | high assurance diode
+        TOP SECRET | CONFIDENTIAL | high assurance diode
 
-        SECRET | high assurance diode
+        TOP SECRET | SECRET | high assurance diode
 
-        TOP SECRET | high assurance diode'
+        TOP SECRET | TOP SECRET | high assurance diode'
       implementation_groups:
       - all-classifications-must
     - urn: urn:defend:risk:req_node:nzism-v4:19.4:4:2
@@ -51006,27 +51231,27 @@ objects:
       description: "Common VoIP and UC security risks and threats.\nRisk | Typical\
         \ Symptoms | Threat | Countermeasures\nReconnaissance scan | Address or port\
         \ scan is used to footprint network topology | Targeted denial of service,\
-        \ fraud, theft | Intrusion detection Protection against registration floods\n\
+        \ fraud, theft | Intrusion detection\nProtection against registration floods\n\
         Adversary in the middle | Attacker intercepts session to impersonate(spoof)\
         \ caller | Targeted denial of service, breach of privacy, fraud, theft | TLS\
         \ encryption for SIP with separate TLS certificates for SIP Service Providers\n\
         Eavesdropping | Attacker \u201Csniffs\u201D session for the purpose of social\
-        \ engineering | Breach of privacy, fraud, theft | Intrusion detection Encryption\n\
+        \ engineering | Breach of privacy, fraud, theft | Intrusion detection\nEncryption\n\
         Session hijacking | Attacker compromises valuable information by rerouting\
         \ call | Breach of privacy, fraud, theft | Intrusion detection\nSession overload\
         \ | Excessive signalling or media traffic(malicious, non-malicious) is experienced\
         \ | Denial of service | Protection against registration floods\nProtocol fuzzing\
         \ | Malformed packets, semantically or syntactically incorrect flows are encountered\
-        \ | Denial of service | Malformed packet protection Protocol anomaly protection\
-        \ TCP reassembly for fragmented packet protection Strict TCP validation to\
+        \ | Denial of service | Malformed packet protection\nProtocol anomaly protection\n\
+        TCP reassembly for fragmented packet protection\nStrict TCP validation to\
         \ ensure TCP session state enforcement, validation of sequence and acknowledgement\
         \ numbers, rejection of bad TCP flag combinations\nMedia injection | Attacker\
         \ inserts unwanted or corrupted content into messages compromising packet/data\
-        \ stream integrity | Denial of service, fraud | Application aware firewalls\
-        \ Intrusion prevention /detection Encryption\nToll Fraud | Unexplained/unusual\
+        \ stream integrity | Denial of service, fraud | Application aware firewalls\n\
+        Intrusion prevention /detection\nEncryption\nToll Fraud | Unexplained/unusual\
         \ calling activity, increased costs/carrier notification/alert | Fraud, financial\
-        \ loss, breach of privacy, information loss | Application aware firewalls\
-        \ Intrusion prevention /detection Encryption"
+        \ loss, breach of privacy, information loss | Application aware firewalls\n\
+        Intrusion prevention /detection\nEncryption"
     - urn: urn:defend:risk:req_node:nzism-v4:19.5.17
       assessable: false
       depth: 4
@@ -51140,7 +51365,9 @@ objects:
         (niap-ccevs.org)
 
         | PP-Module for Voice and Video over IP (VVoIP), October 2020, version 1.0
-        | NIAP | mod_vvoip_v1.0.pdf (niap-ccevs.org) NIAP (niap-ccevs.org)
+        | NIAP | mod_vvoip_v1.0.pdf (niap-ccevs.org)
+
+        NIAP (niap-ccevs.org)
 
         | DHS 4300A Sensitive Systems Handbook Attachment Q5 To Handbook v. 11.0 Voice
         over Internet Protocol (VoIP) Version 11.0 December 22, 2014 | DHS | https://www.dhs.gov/sites/default/files/publications/4300A%20Handbook%20Attachment%20Q5%20-%20Voice%20over%20IP.pdf
@@ -51178,8 +51405,10 @@ objects:
         T.38 (09/2010) | Procedures for real-time Group 3 facsimile communication
         over IP networks | International Telecommunication Union | https://www.itu.int/rec/T-REC-T.38/e
 
-        V.150.1 (01/2003) | Modem-over-IP networks: Procedures for the end-to-end
-        connection of V-series DCEs | International Telecommunication Union | https://www.itu.int/rec/T-REC-V.150.1-200301-I/en
+        V.150.1 (01/2003) | Modem-over-IP networks: Procedures for the
+
+        end-to-end connection of V-series DCEs | International Telecommunication Union
+        | https://www.itu.int/rec/T-REC-V.150.1-200301-I/en
 
         G.711 | Pulse code modulation (PCM) of voice frequencies | International Telecommunication
         Union | https://www.itu.int/rec/T-REC-G.711/
@@ -52153,9 +52382,11 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV2, GOV5, GOV6, INFOSEC1, INFOSEC2, INFOSEC3
-        and INFOSEC4 | Home | Protective Security Requirements Security governance
-        (GOV) | Protective Security Requirements Information security (INFOSEC) |
-        Protective Security Requirements'
+        and INFOSEC4 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:20.1:6
       assessable: false
       depth: 3
@@ -53662,9 +53893,12 @@ objects:
 
         PSR Mandatory Requirements | GOV2, GOV6, INFOSEC1, INFOSEC2, INFOSEC3, INFOSEC4,
         PERSEC1, PERSEC2, PERSEC3 and PERSEC4 | Home | Protective Security Requirements
-        Security governance (GOV) | Protective Security Requirements Information security
-        (INFOSEC) | Protective Security Requirements Personnel security (PERSEC) |
-        Protective Security Requirements'
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Personnel security (PERSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:21.1:4
       assessable: false
       depth: 3
@@ -55308,10 +55542,13 @@ objects:
         Reference | Title | Source
 
         PSR Mandatory Requirements | GOV2, GOV4, GOV6, INFOSEC1, INFOSEC2, INFOSEC3,
-        INFOSEC4, PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements Security
-        governance (GOV) | Protective Security Requirements Information security (INFOSEC)
-        | Protective Security Requirements Physical security (PHYSEC) | Protective
-        Security Requirements'
+        INFOSEC4, PHYSEC1 and PHYSEC2 | Home | Protective Security Requirements
+
+        Security governance (GOV) | Protective Security Requirements
+
+        Information security (INFOSEC) | Protective Security Requirements
+
+        Physical security (PHYSEC) | Protective Security Requirements'
     - urn: urn:defend:risk:req_node:nzism-v4:22.1:4
       assessable: false
       depth: 3
@@ -57738,11 +57975,20 @@ objects:
 
         Reference | Title | Source
 
-        PSR mandatory requirements | GOV2 - Take a risk-based approach GOV5 - Manage
-        risks when working with others GOV6 - Manage security incidents INFOSEC1 -
-        Understand what you need to protect INFOSEC2 - Design your information security
-        INFOSEC3 - Validate your security measures INFOSEC4 - Keep your security up
-        to date | Mandatory requirements | Protective Security Requirements
+        PSR mandatory requirements | GOV2 - Take a risk-based approach
+
+        GOV5 - Manage risks when working with others
+
+        GOV6 - Manage security incidents
+
+        INFOSEC1 - Understand what you need to protect
+
+        INFOSEC2 - Design your information security
+
+        INFOSEC3 - Validate your security measures
+
+        INFOSEC4 - Keep your security up to date | Mandatory requirements | Protective
+        Security Requirements
 
         PSR protocol for information security | Management protocol for information
         security | Management protocol for information security | Protective Security
@@ -58076,11 +58322,20 @@ objects:
 
         Reference | Title | Source
 
-        PSR mandatory requirements | GOV2 - Take a risk-based approach GOV5 - Manage
-        risks when working with others GOV6 - Manage security incidents INFOSEC1 -
-        Understand what you need to protect INFOSEC2 - Design your information security
-        INFOSEC3 - Validate your security measures INFOSEC4 - Keep your security up
-        to date | Mandatory requirements | Protective Security Requirements
+        PSR mandatory requirements | GOV2 - Take a risk-based approach
+
+        GOV5 - Manage risks when working with others
+
+        GOV6 - Manage security incidents
+
+        INFOSEC1 - Understand what you need to protect
+
+        INFOSEC2 - Design your information security
+
+        INFOSEC3 - Validate your security measures
+
+        INFOSEC4 - Keep your security up to date | Mandatory requirements | Protective
+        Security Requirements
 
         PSR protocol for information security | Management protocol for information
         security | Management protocol for information security | Protective Security
@@ -58557,11 +58812,20 @@ objects:
 
         Reference | Title | Source
 
-        PSR mandatory requirements | GOV2 - Take a risk-based approach GOV5 - Manage
-        risks when working with others GOV6 - Manage security incidents INFOSEC1 -
-        Understand what you need to protect INFOSEC2 - Design your information security
-        INFOSEC3 - Validate your security measures INFOSEC4 - Keep your security up
-        to date | Mandatory requirements | Protective Security Requirements
+        PSR mandatory requirements | GOV2 - Take a risk-based approach
+
+        GOV5 - Manage risks when working with others
+
+        GOV6 - Manage security incidents
+
+        INFOSEC1 - Understand what you need to protect
+
+        INFOSEC2 - Design your information security
+
+        INFOSEC3 - Validate your security measures
+
+        INFOSEC4 - Keep your security up to date | Mandatory requirements | Protective
+        Security Requirements
 
         PSR protocol for information security | Management protocol for information
         security | Management protocol for information security | Protective Security
@@ -58824,11 +59088,20 @@ objects:
 
         Reference | Title | Source
 
-        PSR mandatory requirements | GOV2 - Take a risk-based approach GOV5 - Manage
-        risks when working with others GOV6 - Manage security incidents INFOSEC1 -
-        Understand what you need to protect INFOSEC2 - Design your information security
-        INFOSEC3 - Validate your security measures INFOSEC4 - Keep your security up
-        to date | Mandatory requirements | Protective Security Requirements
+        PSR mandatory requirements | GOV2 - Take a risk-based approach
+
+        GOV5 - Manage risks when working with others
+
+        GOV6 - Manage security incidents
+
+        INFOSEC1 - Understand what you need to protect
+
+        INFOSEC2 - Design your information security
+
+        INFOSEC3 - Validate your security measures
+
+        INFOSEC4 - Keep your security up to date | Mandatory requirements | Protective
+        Security Requirements
 
         PSR protocol for information security | Management protocol for information
         security | Management protocol for information security | Protective Security
@@ -59196,11 +59469,20 @@ objects:
 
         Reference | Title | Source
 
-        PSR mandatory requirements | GOV2 - Take a risk-based approach GOV5 - Manage
-        risks when working with others GOV6 - Manage security incidents INFOSEC1 -
-        Understand what you need to protect INFOSEC2 - Design your information security
-        INFOSEC3 - Validate your security measures INFOSEC4 - Keep your security up
-        to date | Mandatory requirements | Protective Security Requirements
+        PSR mandatory requirements | GOV2 - Take a risk-based approach
+
+        GOV5 - Manage risks when working with others
+
+        GOV6 - Manage security incidents
+
+        INFOSEC1 - Understand what you need to protect
+
+        INFOSEC2 - Design your information security
+
+        INFOSEC3 - Validate your security measures
+
+        INFOSEC4 - Keep your security up to date | Mandatory requirements | Protective
+        Security Requirements
 
         PSR protocol for information security | Management protocol for information
         security | Management protocol for information security | Protective Security
@@ -59424,28 +59706,28 @@ objects:
         \ controls applied to specified information, equipment or materials. Accountable\
         \ information, items or materials are usually uniquely identifiable (usually\
         \ a serial or identification number) and are tracked from acquisition or creation\
-        \ to final disposal. Safe custody is a fundamental and is achieved through:\
-        \ is easily to compute; will usually output a significantly different value,\
-        \ even for small changes made to the input; and can detect many types of data\
-        \ corruptions. allocation to a specific individual (issued or responsibility\
-        \ designated); allocation or designation of responsibility may also require\
+        \ to final disposal. Safe custody is a fundamental and is achieved through:\n\
+        is easily to compute;\nwill usually output a significantly different value,\
+        \ even for small changes made to the input; and\ncan detect many types of\
+        \ data corruptions.\nallocation to a specific individual (issued or responsibility\
+        \ designated);\nallocation or designation of responsibility may also require\
         \ a specific briefing related to the handling, care and protection of particular\
-        \ types of classified information and COMSEC equipment; the allocation, issue\
-        \ or designation being recorded; strict controls over access and movement\
-        \ (special handling requirements); maintenance of a register (manual or electronic);\
-        \ and regular audits to ensure accountability conditions continue to be adhered\
-        \ to and any briefings are current. As a general rule, accountable information,\
+        \ types of classified information and COMSEC equipment;\nthe allocation, issue\
+        \ or designation being recorded;\nstrict controls over access and movement\
+        \ (special handling requirements);\nmaintenance of a register (manual or electronic);\
+        \ and\nregular audits to ensure accountability conditions continue to be adhered\
+        \ to and any briefings are current.\nAs a general rule, accountable information,\
         \ items or materials are afforded physical security protection by specifying\
         \ special handling and accountability conditions. Examples may include cryptographic\
         \ or COMSEC equipment, other high value equipment, money, computers or information\
         \ subject to privacy legislation and regulation. Cryptographic or COMSEC equipment\
         \ and any information classified as CONFIDENTIAL, SECRET or TOP SECRET is\
         \ accountable by definition.\nAccountability | Most contemporary definitions\
-        \ include two key elements: the conferring of responsibility and authority;\
-        \ and the answering for the use of that authority. Accountability exists when\
-        \ the performance of tasks or functions by an individual or organisation,\
+        \ include two key elements:\nthe conferring of responsibility and authority;\
+        \ and\nthe answering for the use of that authority.\nAccountability exists\
+        \ when the performance of tasks or functions by an individual or organisation,\
         \ are subject to another\u2019s oversight, direction or request that they\
-        \ provide information or justification for their actions. Answering for the\
+        \ provide information or justification for their actions.\nAnswering for the\
         \ use of authority means reporting, explaining actions, assuming obligations,\
         \ and submitting to outside or external judgement. Having responsibility means\
         \ having the authority to act, the power to control and the freedom to decide.\
@@ -59472,12 +59754,12 @@ objects:
         \ items being analysed are acceptable. This is the opposite of a deny or block\
         \ list.\nApproved Cryptographic Algorithms | Approved cryptographic algorithms\
         \ have been extensively scrutinised for vulnerabilities by government, industry\
-        \ and academic communities in a practical and theoretical setting. The approved\
+        \ and academic communities in a practical and theoretical setting.\nThe approved\
         \ cryptographic algorithms fall into three categories: asymmetric/public key\
         \ algorithms, hashing algorithms, and symmetric encryption algorithms.\nApproved\
         \ Destruction Facility | The status of \u201Capproved facility\u201D for the\
         \ destruction of media and equipment, applies to a specific installation/site,\
-        \ and is granted by the Director-General GCSB under the NZISM. Approval depends\
+        \ and is granted by the Director-General GCSB under the NZISM.\nApproval depends\
         \ upon the Director-General\u2019s satisfaction that the proposed facilities\
         \ are capable of securely destroying IT equipment, devices and media to the\
         \ standard required under the NZISM and related policies and that procedural\
@@ -59530,25 +59812,25 @@ objects:
         \ controls within a standard.\nCertification Report | A report generated by\
         \ a certification body of a Common Criteria scheme that provides a summary\
         \ of the findings of an evaluation.\nCharacterisation | In the NZISM \u201C\
-        characterisation\u201D is a synonym for \u201Cunique identifier\u201D. This\
+        characterisation\u201D is a synonym for \u201Cunique identifier\u201D.\nThis\
         \ is typically applied to an operating system, programme, library or other\
         \ programmatic element in the form of a checksum which can be calculated from\
         \ a \u201Cknown good\u201D component and stored for comparison should there\
-        \ be any concern that components have been damaged or compromised. Forensic\
+        \ be any concern that components have been damaged or compromised.\nForensic\
         \ methods may also provide characterisation indicators but are likely to require\
-        \ additional levels of expertise. See also Checksum and Hash.\nChecksum |\
-        \ A checksum verifies or checks the integrity of data. A good checksum algorithm:\
-        \ is easily to compute; will usually output a significantly different value,\
-        \ even for small changes made to the input; and can detect many types of data\
-        \ corruptions. Checksums are often used to verify the integrity of operating\
+        \ additional levels of expertise.\nSee also Checksum and Hash.\nChecksum |\
+        \ A checksum verifies or checks the integrity of data.\nA good checksum algorithm:\n\
+        is easily to compute;\nwill usually output a significantly different value,\
+        \ even for small changes made to the input; and\ncan detect many types of\
+        \ data corruptions.\nChecksums are often used to verify the integrity of operating\
         \ system, programme, library or other programmatic elements, images and firmware\
         \ updates. Checksums typically range in length from one to 64-bits, depending\
-        \ on the intended usage and algorithm used to determine the checksum. Checksums\
+        \ on the intended usage and algorithm used to determine the checksum.\nChecksums\
         \ are related to hash functions, fingerprints, randomisation functions, and\
         \ cryptographic hash functions. Note, however, each of those concepts are\
         \ distinct, have different applications and therefore different design goals.\
         \ Check digits and parity bits are special uses of checksums. It is important\
-        \ to recognise that, although related, a hash is not a checksum. See also\
+        \ to recognise that, although related, a hash is not a checksum.\nSee also\
         \ Hash.\nChief Information Security Officer | A senior executive with overall\
         \ responsibility for the governance and management of information risks within\
         \ an agency. This may include coordination between security, ICT and business\
@@ -59561,12 +59843,12 @@ objects:
         \ same interface available to the user.\nCloud deployment model | The term\
         \ deployment model refers to the type of access and the fundamental nature\
         \ of the support infrastructure but is not specific as to the type of service\
-        \ consumed. Typically this includes: \u2022 private cloud, \u2022 public cloud,\
-        \ \u2022 hybrid cloud, and \u2022 multi-cloud.\nCloud service model | The\
-        \ term cloud service model refers to the type of service used. These cloud\
-        \ service offerings are provided and maintained by the cloud service provider.\
-        \ Typical service offerings include: \u2022 Infrastructure-as-a-Service, \u2022\
-        \ Software-as-a-Service, and \u2022 Platform-as-a-Service.\nCloud service\
+        \ consumed. Typically this includes:\n\u2022 private cloud,\n\u2022 public\
+        \ cloud,\n\u2022 hybrid cloud, and\n\u2022 multi-cloud.\nCloud service model\
+        \ | The term cloud service model refers to the type of service used. These\
+        \ cloud service offerings are provided and maintained by the cloud service\
+        \ provider. Typical service offerings include:\n\u2022 Infrastructure-as-a-Service,\n\
+        \u2022 Software-as-a-Service, and\n\u2022 Platform-as-a-Service.\nCloud service\
         \ provider | An external company that provides a platform, infrastructure,\
         \ applications, and/or storage services for its clients.\nCodewords | A short\
         \ (usually a single word) descriptions of a project, operation or activity,\
@@ -59607,7 +59889,7 @@ objects:
         \ | A Cross-Domain Solution (CDS) is a controlled interface that enables secure\
         \ manual and/or automatic access and/or information transfer between different\
         \ security domains while protecting the confidentiality, integrity and availability\
-        \ of each domain. There are several types of CDS including access, multi-level\
+        \ of each domain.\nThere are several types of CDS including access, multi-level\
         \ and transfer gateways.\nCryptographic agility (or crypto-agility) | The\
         \ design of cryptographic protocols, applications, software, hardware and\
         \ infrastructure in a modular way that enables replacing the cryptographic\
@@ -59656,7 +59938,7 @@ objects:
         \ or prevented from execution. A deny list can also be known as a Block List.\
         \ It is the opposite of an allow list which confirms that items are acceptable.\n\
         Department | Term used to describe Public Service Departments and Non-Public\
-        \ Service Departments within the state sector. Refer State Services Commission\
+        \ Service Departments within the state sector.\nRefer State Services Commission\
         \ list of Central Government Agencies \u2013 Central government organisations\
         \ - Te Kawa Mataaho Public Service Commission\nDestroy or destruct (media\
         \ sanitisation) | The destroy sanitisation method makes recovery of target\
@@ -59699,10 +59981,10 @@ objects:
         \ and bomb threats.\nEncapsulating Security Payload | A protocol used for\
         \ encryption and authentication within IPSec.\nEncryption | The transformation\
         \ of data from plaintext (recognisable/readable data) to ciphertext (encrypted\
-        \ and not readable) using a cryptographic key. Data is encrypted using an\
+        \ and not readable) using a cryptographic key.\nData is encrypted using an\
         \ encryption key to produce ciphertext and decrypted to plaintext using a\
         \ decryption key. These keys may be the same (symmetric encryption) or two\
-        \ different keys (asymmetric encryption). Encryption alone does not prevent\
+        \ different keys (asymmetric encryption).\nEncryption alone does not prevent\
         \ interference or unauthorised access but denies the intelligible content\
         \ to unauthorised individuals, organisations or other would-be interceptors.\n\
         Endorsement | Certain information may bear an endorsement marking in addition\
@@ -59710,9 +59992,9 @@ objects:
         \ in their own right and must not appear without a security classification.\
         \ Endorsement markings are warnings that the information has special requirements\
         \ in addition to those indicated by the security classification and should\
-        \ only be used when there is a clear need for special care. Endorsement markings\
-        \ may indicate: the specific nature of information; temporary sensitivities;\
-        \ limitations on availability; or how recipients should handle or disclose\
+        \ only be used when there is a clear need for special care.\nEndorsement markings\
+        \ may indicate:\nthe specific nature of information;\ntemporary sensitivities;\n\
+        limitations on availability; or\nhow recipients should handle or disclose\
         \ information.\nEscort | An individual who supervises visitors to secure areas\
         \ to ensure uncleared visitors are not exposed to classified information,\
         \ conversations equipment and other classified materials. Such visitors may\
@@ -59764,15 +60046,15 @@ objects:
         \ result of a one-way, cryptographic function that converts a data string\
         \ of any length into a unique fixed-length bit string. Typically applied to\
         \ passwords and messages to protect against loss and/or add resistance to\
-        \ attacks. Hashing algorithms or functions are often are designed as a one-way\
+        \ attacks.\nHashing algorithms or functions are often are designed as a one-way\
         \ cryptographic transformation so that it's impossible to reverse the hash\
-        \ process and reconstitute the original string. The values returned by a hash\
-        \ function are variously described as hash values, hash codes, digests, or\
-        \ simply hashes. One common use of a hash is a data structure called a hash\
-        \ table, widely used in computer software for indexing and rapid retrieval\
-        \ of database elements. Note that a hash is not the same as data encryption\
-        \ although it does utilise cryptographic functions. See also Checksum.\nHash\
-        \ Value | See Hash. Also known as \"message digest\".\nHashed Message Authentication\
+        \ process and reconstitute the original string.\nThe values returned by a\
+        \ hash function are variously described as hash values, hash codes, digests,\
+        \ or simply hashes.\nOne common use of a hash is a data structure called a\
+        \ hash table, widely used in computer software for indexing and rapid retrieval\
+        \ of database elements.\nNote that a hash is not the same as data encryption\
+        \ although it does utilise cryptographic functions.\nSee also Checksum.\n\
+        Hash Value | See Hash. Also known as \"message digest\".\nHashed Message Authentication\
         \ Code Algorithms | In cryptography, a keyed-hash message authentication code\
         \ (HMAC) is a specific type of message authentication code (MAC) using a cryptographic\
         \ hash function and a cryptographic key.\nHigh Assurance | High Assurance\
@@ -59795,10 +60077,10 @@ objects:
         Identity and Access Management | Identity and Access Management (IAM) is a\
         \ framework of business processes, policies and technologies that enable and\
         \ support the management of electronic or digital identities, authorisation,\
-        \ privileges and access to organisational resources. Identity management deals\
-        \ with attributes related to a user (including people, machines, devices and\
-        \ systems). Access Management applies organisation processes, policies and\
-        \ security to enable and manage access. The two aspects are highly interdependent\
+        \ privileges and access to organisational resources.\nIdentity management\
+        \ deals with attributes related to a user (including people, machines, devices\
+        \ and systems). Access Management applies organisation processes, policies\
+        \ and security to enable and manage access. The two aspects are highly interdependent\
         \ and are most effectively managed conjointly. An IAM framework is a key element\
         \ in Privileged Access Management (PAM) and Zero Trust architectures.\nImage\
         \ persistence / Image retention | LCD/LED/OLED and plasma technologies can\
@@ -59818,35 +60100,35 @@ objects:
         \ and hardware. Information Assets also include services, information, and\
         \ people, and characteristics such as reputation, brand, image, skills, capability\
         \ and knowledge\nInformation and Communications Technology (ICT) | Information\
-        \ and Communications Technology (ICT) includes: Information management; Technology\
-        \ infrastructure; and Technology-enabled business processes and services\n\
-        Information Security | Measures relating to the confidentiality, availability\
-        \ and integrity of information that is processed, stored and communicated\
-        \ by electronic or any other means.\nInformation Security Incident | An occurrence\
-        \ or activity that may threaten the confidentiality, integrity or availability\
-        \ of a system or the information stored, processed or communicated by it or\
-        \ by any other process or system and processes.\nInformation Security Policy\
-        \ | A high-level document that describes how an agency protects its information.\
-        \ The CSP is normally developed to cover all systems and can exist as a single\
-        \ document or as a set of related documents.\nInformation Technology Security\
-        \ Manager | ITSMs are executives within an agency that act as a conduit between\
-        \ the strategic directions provided by the CISO and the technical efforts\
-        \ of systems administrators. The main responsibility of ITSMs is the administrative\
-        \ controls relating to information security within the agency.\nInfrared Device\
-        \ | A device such as a mouse, keyboard, pointing device, laptop and smart\
-        \ phone that have an infrared communications capability.\nInfrastructure-as-a-Service\
-        \ | Infrastructure-as-a-Service is where the cloud service provider offers\
-        \ access to a variety of capabilities and technologies on demand. Service\
-        \ is provided either over the public Internet or through dedicated connections.\n\
-        Internet Key Exchange Extended Authentication | Used to provide an additional\
-        \ level of authentication by allowing IPSec gateways to request additional\
-        \ authentication information from remote users. As a result, users are forced\
-        \ to respond with credentials before being allowed access to the connection.\n\
-        Intrusion Detection System | An automated system used to identify an infringement\
-        \ of security policy from an internal or external source.\nIntrusion Prevention\
-        \ System | A security device, resident on a specific host, which monitors\
-        \ system activities for malicious or unwanted behaviour and can react in real-time\
-        \ to block or prevent those activities."
+        \ and Communications Technology (ICT) includes:\nInformation management;\n\
+        Technology infrastructure; and\nTechnology-enabled business processes and\
+        \ services\nInformation Security | Measures relating to the confidentiality,\
+        \ availability and integrity of information that is processed, stored and\
+        \ communicated by electronic or any other means.\nInformation Security Incident\
+        \ | An occurrence or activity that may threaten the confidentiality, integrity\
+        \ or availability of a system or the information stored, processed or communicated\
+        \ by it or by any other process or system and processes.\nInformation Security\
+        \ Policy | A high-level document that describes how an agency protects its\
+        \ information. The CSP is normally developed to cover all systems and can\
+        \ exist as a single document or as a set of related documents.\nInformation\
+        \ Technology Security Manager | ITSMs are executives within an agency that\
+        \ act as a conduit between the strategic directions provided by the CISO and\
+        \ the technical efforts of systems administrators. The main responsibility\
+        \ of ITSMs is the administrative controls relating to information security\
+        \ within the agency.\nInfrared Device | A device such as a mouse, keyboard,\
+        \ pointing device, laptop and smart phone that have an infrared communications\
+        \ capability.\nInfrastructure-as-a-Service | Infrastructure-as-a-Service is\
+        \ where the cloud service provider offers access to a variety of capabilities\
+        \ and technologies on demand. Service is provided either over the public Internet\
+        \ or through dedicated connections.\nInternet Key Exchange Extended Authentication\
+        \ | Used to provide an additional level of authentication by allowing IPSec\
+        \ gateways to request additional authentication information from remote users.\
+        \ As a result, users are forced to respond with credentials before being allowed\
+        \ access to the connection.\nIntrusion Detection System | An automated system\
+        \ used to identify an infringement of security policy from an internal or\
+        \ external source.\nIntrusion Prevention System | A security device, resident\
+        \ on a specific host, which monitors system activities for malicious or unwanted\
+        \ behaviour and can react in real-time to block or prevent those activities."
     - urn: urn:defend:risk:req_node:nzism-v4:24.2.1:1
       assessable: false
       depth: 5
@@ -59958,10 +60240,10 @@ objects:
         \ by a government department or agency. See the Official Information Act 1982\
         \ (as amended).\nOpenPGP | An open-source implementation of Pretty Good Privacy\
         \ (PGP), a widely available cryptographic toolkit.\nOversight | The term is\
-        \ used in this document in the following ways: In the context of governance\
+        \ used in this document in the following ways:\nIn the context of governance\
         \ where the term is used to describe the responsibility and requirement to\
         \ manage, govern, inspect or direct activities to ensure particular outcomes,\
-        \ e.g. the oversight of supply contracts. In the physical security context\
+        \ e.g. the oversight of supply contracts.\nIn the physical security context\
         \ to describe the ability to observe activity (surveillance) and/or read materials\
         \ which should be protected and shared only under strict guidelines. It enables\
         \ the systematic observation of places and people by visual, audio, electronic,\
@@ -59990,10 +60272,10 @@ objects:
         \ has a special handling requirement or a distribution that is restricted\
         \ to a particular audience.\nPrivate Network | A private network is a network\
         \ and infrastructure owned, managed and controlled by a single entity for\
-        \ its exclusive use. This term includes networks used by private organisations,\
+        \ its exclusive use.\nThis term includes networks used by private organisations,\
         \ nongovernment organisations, state owned enterprises, or government department,\
-        \ agencies and ministries. If any part of the transmission path utilises any\
-        \ element of a public network, such as telecommunications or data services\
+        \ agencies and ministries.\nIf any part of the transmission path utilises\
+        \ any element of a public network, such as telecommunications or data services\
         \ from a service provider that utilise any component of local, regional or\
         \ national infrastructure, then the network is defined as a public network\n\
         Privileged Access Management (PAM) | Privileged Access Management (PAM) \u2013\
@@ -60228,7 +60510,7 @@ objects:
         \ contained data.\nWEEE | Electrical and electronic equipment contains a complex\
         \ mix of materials, components and substances, many which can be poisonous,\
         \ carcinogenic or toxic in particulate or dust form. This is known as Waste\
-        \ from Electrical and electronic equipment (WEEE). Destruction and disposal\
+        \ from Electrical and electronic equipment (WEEE).\nDestruction and disposal\
         \ of WEEE needs to be managed carefully to avoid the potential of serious\
         \ health risk or environmental hazard.\nWi-Fi Protected Access | Protocols\
         \ designed to replace WEP. They refer to components of the 802.11i security\

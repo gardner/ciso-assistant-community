@@ -5,12 +5,14 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 from zipfile import ZipFile
 
 import yaml
 from openpyxl import load_workbook
 
 from tools.convert_library_v2 import create_library
+from tools.excel.nzism import prep_nzism
 
 
 class NzismImportTest(unittest.TestCase):
@@ -99,7 +101,9 @@ class NzismImportTest(unittest.TestCase):
         self.assertEqual(library["urn"], "urn:defend:risk:library:nzism-v3")
         self.assertEqual(library["version"], 3)
         self.assertEqual(library["ref_id"], "NSIZM-v3")
-        node = library["objects"]["frameworks"][0]["requirement_nodes"][-1]
+        framework = library["objects"]["frameworks"][0]
+        self.assertEqual(framework.get("max_score", 100), 100)
+        node = framework["requirement_nodes"][-1]
         self.assertEqual(node["implementation_groups"], ["All Classifications - MUST"])
 
     def test_glossary_text_survives_the_excel_cell_limit(self):
@@ -127,3 +131,50 @@ class NzismImportTest(unittest.TestCase):
         self.assertEqual(table["description"], "Example | • |")
         self.assertIn("1.1.2", figure["description"])
         self.assertNotIn("base64", figure["description"])
+
+    def test_table_rows_retain_merged_labels_and_multiline_cells(self):
+        html = """<table>
+            <tr><td colspan="2">High network</td><td>Low network</td><td>Device</td></tr>
+            <tr><td rowspan="2">High</td><td class="table-cell-green" rowspan="2">&nbsp;</td>
+                <td>Low</td><td><p>One</p><ul><li>Two</li><li>Three</li></ul></td></tr>
+            <tr><td>Other</td><td>Four<br>Five</td></tr>
+        </table>"""
+        self.assertEqual(
+            prep_nzism.paragraph_text(html, "19.4.4.C.01"),
+            "High network | Low network | Device\n"
+            "High | Low | One\nTwo\nThree\nHigh | Other | Four\nFive",
+        )
+
+    def test_table_merge_up_applies_to_each_following_row(self):
+        html = """<table><tr><td>Database</td><td>Access</td></tr>
+            <tr><td class="table-control-cell-merge-up"></td><td>Denials</td></tr>
+            <tr><td class="table-control-cell-merge-up"></td><td>Changes</td></tr>
+            <tr><td>Application</td><td>Errors</td></tr></table>"""
+        self.assertEqual(
+            prep_nzism.paragraph_text(html, "16.6.10.C.01"),
+            "Database | Access\nDatabase | Denials\nDatabase | Changes\nApplication | Errors",
+        )
+
+    def test_failed_save_keeps_previous_workbook(self):
+        def failed_save(workbook, path):
+            Path(path).write_bytes(b"incomplete")
+            raise OSError("write failed")
+
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory)
+            source = folder / "nzism.xml"
+            source.write_text(
+                '<xml><chapter title="1. Scope"/></xml>', encoding="utf-8"
+            )
+            destination = folder / "nzism-4.xlsx"
+            destination.write_bytes(b"previous workbook")
+            with (
+                patch.object(
+                    sys, "argv", ["prep_nzism.py", source.name, directory, "4"]
+                ),
+                patch.object(prep_nzism.Workbook, "save", failed_save),
+                self.assertRaisesRegex(OSError, "write failed"),
+            ):
+                prep_nzism.main()
+            self.assertEqual(destination.read_bytes(), b"previous workbook")
+            self.assertEqual(set(folder.iterdir()), {source, destination})

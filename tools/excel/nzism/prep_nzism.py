@@ -3,6 +3,7 @@
 import argparse
 import re
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from bs4 import BeautifulSoup
@@ -57,6 +58,31 @@ def read_manual(path: Path):
             return ElementTree.parse(source).getroot()
 
 
+def table_text(table) -> str:
+    """Repeat shared values so each row still makes sense as plain text."""
+    rows = table.find_all("tr")
+    grid = [{} for _ in rows]
+    for index, row in enumerate(rows):
+        column = 0
+        for cell in row.find_all(["td", "th"]):
+            while column in grid[index]:
+                column += 1
+            value = cell.get_text().strip()
+            classes = cell.get("class", [])
+            if not value and index and "table-control-cell-merge-up" in classes:
+                value = grid[index - 1].get(column, "")
+            elif not value and any(c.startswith("table-cell-") for c in classes):
+                # The gateway tables include an extra colour swatch beside the label.
+                value = None
+            for target in grid[index : index + int(cell.get("rowspan", 1))]:
+                target[column] = value
+            column += int(cell.get("colspan", 1))
+
+    return "\n".join(
+        " | ".join(row[c] for c in sorted(row) if row[c] is not None) for row in grid
+    )
+
+
 def paragraph_text(html: str, ref_id: str) -> str:
     """Keep table rows and list items separate without breaking inline markup."""
     soup = BeautifulSoup(html, "lxml")
@@ -65,11 +91,8 @@ def paragraph_text(html: str, ref_id: str) -> str:
         marker.replace_with("•")
     for tag in soup.find_all(["p", "br", "li", "div"]):
         tag.insert_after("\n")
-    for row in soup.find_all("tr"):
-        cells = [
-            " ".join(cell.get_text().split()) for cell in row.find_all(["td", "th"])
-        ]
-        row.replace_with("\n" + " | ".join(cells) + "\n")
+    for table in soup.find_all("table"):
+        table.replace_with("\n" + table_text(table) + "\n")
 
     lines = (" ".join(line.split()) for line in soup.get_text().splitlines())
     text = "\n".join(line for line in lines if line)
@@ -177,8 +200,10 @@ def build_workbook(manual, major_version: str, packager: str) -> Workbook:
         ["provider", "New Zealand Government Communications Security Bureau"]
     )
     library.append(["packager", packager])
-    framework.append(["min_score", 0])
-    framework.append(["max_score", 1])
+    # The published v3 framework uses the loader's default score bounds.
+    if not is_v3:
+        framework.append(["min_score", 0])
+        framework.append(["max_score", 1])
     framework.append(["scores_definition", "scores"])
     framework.append(["implementation_groups_definition", "implementation_groups"])
 
@@ -227,7 +252,11 @@ def main():
     source = args.folderpath / args.filename
     destination = args.folderpath / f"nzism-{major_version}.xlsx"
     workbook = build_workbook(read_manual(source), major_version, args.packager)
-    workbook.save(destination)
+    # Replace only after a complete save, on the same filesystem as the destination.
+    with TemporaryDirectory(dir=destination.parent) as staging:
+        temporary = Path(staging) / destination.name
+        workbook.save(temporary)
+        temporary.replace(destination)
     print(f"Generated {destination}")
 
 
